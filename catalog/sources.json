@@ -1,0 +1,89 @@
+{
+  "review_date": "2026-12-08",
+  "sources": [
+    {
+      "id": "safe-exercise",
+      "title": "MedlinePlus: How to avoid exercise injuries",
+      "url": "https://medlineplus.gov/ency/patientinstructions/000859.htm",
+      "supports": "Warm-up, gradual progression, rest, comfortable stretching, and stopping for pain. Does not establish the efficacy of this SkateFit routine."
+    },
+    {
+      "id": "resistance-2026",
+      "title": "ACSM 2026 resistance training position stand",
+      "url": "https://doi.org/10.1249/MSS.0000000000003897",
+      "supports": "General resistance-training evidence for healthy adults, individualization, and lower-volume power work; not validation of specific skateboard tricks."
+    },
+    {
+      "id": "resistance-summary",
+      "title": "ACSM: Updated resistance training guidelines",
+      "url": "https://acsm.org/resistance-training-guidelines-update-2026/",
+      "supports": "Public summary of the 2026 position stand: appropriate, sustainable training rather than complexity or mandatory failure."
+    },
+    {
+      "id": "hip-conditioning",
+      "title": "AAOS: Hip conditioning program",
+      "url": "https://www.orthoinfo.org/bodypart/hip-thigh/hip-conditioning-program/",
+      "supports": "Reference anatomy for hamstring, posterior hip, abductor/adductor and clamshell movements; rehabilitation program is not transplanted as a universal prescription."
+    },
+    {
+      "id": "ankle-conditioning",
+      "title": "AAOS: Foot and ankle conditioning program",
+      "url": "https://www.orthoinfo.org/bodypart/foot-ankle/foot-and-ankle-conditioning-program/",
+      "supports": "Reference ankle range-of-motion, resistance and calf exercise mechanics; no individual sprain-prevention guarantee."
+    },
+    {
+      "id": "knee-conditioning",
+      "title": "AAOS: Knee conditioning program",
+      "url": "https://www.orthoinfo.org/bodypart/kneelower-leg/knee-conditioning-program/",
+      "supports": "Quadriceps, hamstring and calf anatomy and gentle stretching principles."
+    },
+    {
+      "id": "exercise-library",
+      "title": "NASM: Exercise library",
+      "url": "https://www.nasm.org/resource-center/exercise-library",
+      "supports": "General movement patterns and primary muscle groups for bridges, hinges, squats, lunges, planks and presses. Compound variants are described from the actual repository clips."
+    },
+    {
+      "id": "balance-basics",
+      "title": "NHS: Balance exercises",
+      "url": "https://www.nhs.uk/live-well/exercise/balance-exercises/",
+      "supports": "Gradual balance practice on a stable surface with wall or chair support available."
+    },
+    {
+      "id": "plyometric-principles",
+      "title": "NSCA: Basics of strength and conditioning manual",
+      "url": "https://www.nsca.com/contentassets/116c55d64e1343d2b264e05aaf158a91/basics_of_strength_and_conditioning_manual.pdf",
+      "supports": "Chapter on special training methods: preparation, low-intensity entry, progressive loading and attention to landing surfaces and skill."
+    },
+    {
+      "id": "lateral-jump",
+      "title": "ACE: Lateral cone jumps",
+      "url": "https://www.acefitness.org/resources/everyone/exercise-library/120/lateral-cone-jumps/",
+      "supports": "Landing mechanics and need to learn basic squatting/jumping before lateral jumping. SkateFit uses smaller entry options and no elevated obstacles."
+    },
+    {
+      "id": "step-up",
+      "title": "ACE: Step-up",
+      "url": "https://www.acefitness.org/resources/everyone/exercise-library/28/step-up/",
+      "supports": "Stable platform, foot placement and controlled step mechanics; no universal high-box or fixed-weight requirement."
+    },
+    {
+      "id": "kettlebell-basics",
+      "title": "ACE: How to get started with kettlebells",
+      "url": "https://www.acefitness.org/resources/pros/expert-articles/5269/how-to-get-started-with-kettlebells/",
+      "supports": "Learn deadlift/hinge skills before swinging; movement quality and controlled hip drive."
+    },
+    {
+      "id": "balanced-strength",
+      "title": "NHS: How to improve strength and flexibility",
+      "url": "https://www.nhs.uk/live-well/exercise/how-to-improve-strength-flexibility/",
+      "supports": "Strength work should cover the major muscle groups over a program; no universal duration for strength and flexibility sessions."
+    },
+    {
+      "id": "rest-context",
+      "title": "ACSM 2002 progression position stand (historical rest guidance)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11828249/",
+      "supports": "Context for the optional 1–2 minute strength and 2–3 minute power rest starting points. Superseded for overall programming by the 2026 position stand; rest still depends on effort and readiness."
+    }
+  ]
+}

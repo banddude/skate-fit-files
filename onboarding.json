@@ -3,31 +3,31 @@
     "welcome": {
       "icon": "skater_icon",
       "title": "Welcome to SkateFit",
-      "subtitle": "Skateboarding-Specific Fitness",
-      "description": "Build the strength, balance and mobility you need to train like a skater and progress like a pro.",
+      "subtitle": "Fitness for Skaters",
+      "description": "Explore strength, balance, and mobility exercises alongside your skating practice.",
       "features": [
         {
           "icon": "target",
-          "title": "Skate-Specific Training",
-          "description": "Exercises designed for skateboarding strength and balance",
+          "title": "Training for Skaters",
+          "description": "General conditioning with clear movement instructions",
           "color": "mint"
         },
         {
           "icon": "star.fill",
           "title": "3 Difficulty Levels",
-          "description": "Progress from beginner to advanced at your own pace",
+          "description": "Choose manageable repetitions and variations at your own pace",
           "color": "blue"
         },
         {
           "icon": "play.rectangle.fill",
-          "title": "Follow-Along Videos",
-          "description": "Crystal clear demonstrations for every exercise",
+          "title": "Exercise Demonstrations",
+          "description": "Preview each movement and read the guide before trying it",
           "color": "purple"
         },
         {
           "icon": "clock.fill",
-          "title": "Quick Sessions",
-          "description": "Get stronger in just 25-35 minutes",
+          "title": "Flexible Sessions",
+          "description": "Choose exercises and rest periods that fit your experience",
           "color": "orange"
         }
       ]
@@ -35,25 +35,25 @@
     "difficulty": {
       "icon": "figure.strengthtraining.traditional",
       "title": "Difficulty Levels",
-      "description": "Each workout has three difficulty options. Choose any level when you start a workout session.",
-      "proTip": "Select your preferred difficulty each time you start a workout",
+      "description": "The three options suggest repetitions, holds, and variations. They are starting points, not required milestones.",
+      "proTip": "Use a simpler option whenever control is difficult. Stop for pain or feeling unwell.",
       "cards": [
         {
           "icon": null,
           "title": "Beginner",
-          "description": "Perfect for getting started. Lower repetitions and lighter weights to build foundation and form.",
+          "description": "Start with a manageable range and light or no resistance while learning the movement.",
           "color": "mint"
         },
         {
           "icon": null,
           "title": "Intermediate",
-          "description": "Step up your game. Moderate repetitions and medium weights to build strength and endurance.",
+          "description": "Add repetitions or sets gradually when technique and recovery remain comfortable.",
           "color": "blue"
         },
         {
           "icon": null,
           "title": "Advanced",
-          "description": "Challenge yourself. Higher repetitions and heavy weights for maximum gains and performance.",
+          "description": "Use the more demanding option only when controlled. Heavier weights are not required.",
           "color": "purple"
         }
       ]
@@ -61,31 +61,31 @@
     "equipment": {
       "icon": "dumbbell.fill",
       "title": "What You'll Need",
-      "description": "Simple equipment you probably already have or can easily get.",
-      "proTip": "Missing equipment? No worries! Every exercise has alternatives.",
+      "description": "Check each workout and exercise for its equipment and any supported starting variation.",
+      "proTip": "Use stable, suitable equipment. If a drill needs equipment you do not have, choose another drill.",
       "cards": [
         {
           "icon": "circle.dashed",
           "title": "Resistance Bands",
-          "description": "Light, medium, and heavy resistance",
+          "description": "Use a band that allows controlled movement; check it for damage.",
           "color": "mint"
         },
         {
           "icon": "dumbbell.fill",
           "title": "Dumbbells",
-          "description": "5-20 lbs adjustable weights",
+          "description": "Choose a manageable load rather than a fixed weight for your level.",
           "color": "blue"
         },
         {
           "icon": "circle.fill",
           "title": "Medicine Ball",
-          "description": "6-12 lbs for core work",
+          "description": "Choose a suitable size and comfortable load for the specific exercise.",
           "color": "purple"
         },
         {
           "icon": "square.stack.3d.up",
           "title": "Step/Box",
-          "description": "For step-ups and balance",
+          "description": "Use a stable, non-slip exercise step at a height you can control.",
           "color": "orange"
         }
       ]
@@ -93,25 +93,25 @@
     "tutorial": {
       "icon": "play.rectangle.fill",
       "title": "Using Your Workouts",
-      "description": "Simple gestures to navigate through your training sessions.",
-      "proTip": "Watch the entire exercise once before starting to understand the movement pattern.",
+      "description": "Preview demonstrations, read the instructions, and start a session when you are ready to exercise.",
+      "proTip": "A video may show a harder variation. Follow the easier instructions and take the rests you need.",
       "cards": [
         {
           "icon": "hand.draw",
-          "title": "Swipe Between Exercises (← →)",
-          "description": "Swipe left or right to move through your workout exercises",
+          "title": "Preview the Exercise",
+          "description": "Open an exercise to view its demonstration and instructions.",
           "color": "blue"
         },
         {
           "icon": "hand.tap.fill",
-          "title": "Long Press for Details (HOLD)",
-          "description": "Long press on the video to see detailed exercise instructions",
+          "title": "Read the Guide",
+          "description": "Use the exercise details control to see movement, equipment, and safety guidance.",
           "color": "purple"
         },
         {
           "icon": "arrow.down.circle.fill",
-          "title": "Swipe Down to Exit (↓)",
-          "description": "Swipe down to leave your workout and return to the main screen",
+          "title": "Finish Your Session",
+          "description": "Pause when resting or leaving the app. Finish only the activity you actually performed.",
           "color": "orange"
         }
       ]
