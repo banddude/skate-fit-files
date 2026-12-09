@@ -1,131 +1,41 @@
-# Privacy Policy for SkateFit
+# SkateFit Privacy Policy
 
-**Effective Date:** August 25, 2025  
-**Last Updated:** August 25, 2025
+**Last updated: December 8, 2026**
 
-## Overview
+This policy describes the SkateFit iOS and Android apps and the public SkateFit content website. Features vary by app version. Workout history and optional Apple Health export apply to versions that include those features.
 
-SkateFit is committed to protecting your privacy. This Privacy Policy explains how our iOS fitness app handles information when you use our service.
+## Information saved in the app
 
-**The short version: We don't collect, store, or share any of your personal information.**
+SkateFit does not require an account. The apps save preferences, favorites, playlists, downloaded public workout instructions, and completed video downloads in app storage. When you explicitly save a workout session, history records a session identifier, the workout name and identifier, selected difficulty, start and end times, and active session duration. The iOS app also retains pause intervals and the status and activity category of an Apple Health export.
 
-## Information We Do NOT Collect
+Session time is recorded by an app timer and confirmed by you. It is not a measurement of completed repetitions, exertion, calories, heart rate, distance, or whether every exercise was performed. Viewing an exercise demonstration alone does not create a saved workout.
 
-SkateFit is designed with privacy in mind. We do not collect, store, transmit, or have access to any of the following:
+The current apps do not send saved workout history, favorites, or playlists to a SkateFit server. They do not include advertising, behavioral analytics, or a SkateFit account or cloud synchronization service. Local app data may be included in operating-system backups or device transfers according to your Apple or Android settings. Backup behavior is controlled by the platform and your settings; it is not a promise that every copy of your data stays on one device.
 
-- Personal identification information (name, email, phone number, address)
-- Device identifiers or advertising IDs
-- Location data or GPS coordinates
-- Health and fitness data
-- Usage analytics or app behavior tracking
-- Crash reports or diagnostic information
-- Photos, camera, or microphone access
-- Contacts or calendar information
-- Social media account information
-- Payment or financial information
-- Any other personal or sensitive data
+## Optional Apple Health integration on iOS
 
-## How the App Works
+Saving a session in SkateFit does not automatically send it to Apple Health. From Workout History, you can choose a saved session and request an Apple Health export. SkateFit requests permission to write workouts only. You can decline and continue using the app and local workout history.
 
-SkateFit operates as a completely offline-first app that:
+With permission, SkateFit writes the workout's start and end times, pause events, selected activity category, and app metadata identifying the session, workout, and difficulty. A stable session identifier supports retrying an export without intentionally creating a second copy. SkateFit does not request access to read your Health records and does not write estimated calories, heart-rate samples, distance, steps, or fabricated exercise-minute samples.
 
-1. **Downloads Public Content**: The app downloads workout videos and instructions from our public GitHub repository (github.com/banddude/skate-fit-files)
-2. **Stores Content Locally**: All workout content is cached on your device for offline use
-3. **No Account Required**: You can use all app features without creating an account or providing any information
-4. **No Data Transmission**: The app does not send any information about you or your usage back to us or any third parties
+Apple controls Health storage, permissions, and any Health synchronization you enable. You can manage SkateFit's access in Apple Health or system settings. Deleting a session from SkateFit history or deleting SkateFit does not instruct Apple Health to delete an exported workout. Manage those workouts separately in Apple Health. See [Apple's Health privacy information](https://www.apple.com/legal/privacy/data/en/health-app/) and [Health data management guidance](https://support.apple.com/108779).
 
-## Third-Party Services
+Android does not currently export workouts to Health Connect or Apple Health.
 
-### GitHub Content Delivery
-- **What**: The app downloads workout content from GitHub's public content delivery network
-- **Data Shared**: None - this is a standard web request that doesn't include personal information
-- **Privacy Policy**: https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement
+## Public workout content and network requests
 
-### Apple App Store
-- **What**: App downloads and updates are handled by Apple's App Store
-- **Data Shared**: Any information shared is between you and Apple, not SkateFit
-- **Privacy Policy**: https://www.apple.com/privacy/
+The apps retrieve public workout instructions and demonstration videos over HTTPS from GitHub and its content-delivery hosts. These requests necessarily expose connection information to those hosts, such as your IP address, request time, requested file path, and ordinary client headers. A video filename may indicate which demonstration was requested. These requests do not contain your saved workout-session history, favorites, playlists, name, or email.
 
-## Data Storage
+The public website is also hosted by GitHub Pages and includes links and an App Store badge served by Apple. Visiting those pages or following external links involves requests to the relevant provider. Providers process requests under their own policies, including the [GitHub General Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) and [Apple Privacy Policy](https://www.apple.com/privacy/). App distribution, operating-system diagnostics, backups, and device services are governed by the relevant platform's settings and policies, including [Google's Privacy Policy](https://policies.google.com/privacy).
 
-- **Local Storage Only**: All app preferences and downloaded content are stored locally on your device
-- **No Cloud Sync**: We do not sync any data to cloud services
-- **App Deletion**: All app data is permanently deleted when you uninstall the app
+## Your controls and retention
 
-## Children's Privacy (COPPA Compliance)
+You can remove favorites and playlists and delete saved sessions in the app. Downloads and Storage removes downloaded videos while retaining instructions, favorites, playlists, and workout history. Removing the app generally removes its local app storage; copies may remain in device backups or transfers, and separately exported Apple Health records remain under Health's controls. Corrupt local history may be retained as a recovery copy in app storage instead of silently overwriting it.
 
-SkateFit does not knowingly collect any information from children under 13 years of age. Since we don't collect any personal information from users of any age, our app is safe for children to use under parental supervision.
+SkateFit does not operate a server holding these app records for account access or restoration. Keep your device and backup settings appropriate for the information you choose to save.
 
-## International Users (GDPR Compliance)
+## Contact and updates
 
-For users in the European Economic Area (EEA):
-- **No Data Processing**: Since we don't collect personal data, GDPR data processing regulations don't apply
-- **No Consent Required**: We don't need your consent for data processing because no processing occurs
-- **Your Rights**: While we don't have any of your data to access, correct, or delete, you can contact us with any questions
+If you email support, the information you choose to include, your email address, and the message are available to the recipient and email providers so your request can be handled. Do not include sensitive health information in a public GitHub issue. Questions about this policy can be sent to [skateboardfitness@gmail.com](mailto:skateboardfitness@gmail.com).
 
-## California Privacy Rights (CCPA Compliance)
-
-For California residents:
-- **No Sale of Personal Information**: We don't collect personal information, so we have nothing to sell
-- **No Data Sharing**: We don't share personal information with third parties
-- **Your Rights**: Since we don't collect data, there's no personal information to access, delete, or opt out of
-
-## Changes to This Privacy Policy
-
-We may update this Privacy Policy from time to time to reflect:
-- Changes in privacy laws or regulations
-- Updates to our app functionality
-- Clarifications to our privacy practices
-
-When we make changes:
-- We will update the "Last Updated" date at the top of this policy
-- For material changes, we will provide notice through the App Store update description
-- Your continued use of the app constitutes acceptance of any changes
-
-## Contact Information
-
-If you have questions about this Privacy Policy or SkateFit's privacy practices:
-
-**Email:** skateboardfitness@gmail.com  
-**GitHub:** https://github.com/banddude/skatefit-ios  
-
-## Legal Basis for Processing (EU Users)
-
-Since SkateFit doesn't process personal data, we don't require a legal basis under GDPR. The app functions entirely through:
-- Legitimate interest in providing fitness content (no personal data involved)
-- Public content delivery that doesn't involve personal data processing
-
-## Data Retention
-
-**Retention Period:** N/A - We don't collect data to retain
-
-**Local Data:** Any content downloaded to your device is under your control and is deleted when you uninstall the app.
-
-## Security
-
-While we don't collect personal data, we still maintain security best practices:
-- All content is delivered over HTTPS encrypted connections
-- The app doesn't transmit sensitive information
-- Local app data follows iOS security standards
-
-## Compliance Certifications
-
-This privacy policy is designed to comply with:
-- ✅ Apple App Store Review Guidelines
-- ✅ General Data Protection Regulation (GDPR)
-- ✅ California Consumer Privacy Act (CCPA)
-- ✅ Children's Online Privacy Protection Act (COPPA)
-- ✅ Canada's Personal Information Protection and Electronic Documents Act (PIPEDA)
-
-## Summary
-
-**What we collect:** Nothing  
-**What we store:** Workout content (public, non-personal)  
-**What we share:** Nothing  
-**What we track:** Nothing  
-
-SkateFit is built for skaters who value their privacy. Train hard, progress fast, keep your data private.
-
----
-
-*This privacy policy was last updated on August 25, 2025. For the most current version, please check our app or GitHub repository.*
+This policy may change as app behavior changes. The date above identifies this revision. This policy describes data handling; it does not certify medical suitability, safety for children, or legal compliance in every jurisdiction.

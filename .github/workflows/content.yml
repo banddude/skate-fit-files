@@ -1,0 +1,22 @@
+name: Validate shared content
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  content:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          lfs: false
+          persist-credentials: false
+      - name: Validate catalog and tracked video references
+        run: python3 scripts/validate_content.py
+      - name: Check validator regressions
+        run: python3 -m unittest discover -s tests -v

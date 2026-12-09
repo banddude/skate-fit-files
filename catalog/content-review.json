@@ -1,0 +1,894 @@
+{
+  "review_date": "2026-12-08",
+  "scope": "Editorial and evidence-informed review of all workout entries; not individualized clinical clearance or independent certification of demonstration technique.",
+  "entries": [
+    {
+      "workout": "Full Body Workout",
+      "number": 1,
+      "exercise": "Lay-back knee hugs",
+      "video_file": "lay_back_knee_hugs",
+      "section": "Warm-up",
+      "changes": "Corrected knee-to-chest target from hip-flexor/core activation to posterior hip stretch; removed lifted-head and forced straight-leg requirements.",
+      "source_ids": [
+        "hip-conditioning",
+        "safe-exercise"
+      ],
+      "media_review": "Four sampled frames inspected across the referenced clip; descriptive variation checked, not a clinical or frame-by-frame technique certification.",
+      "reviewed_content_sha256": "e68e1687ca965cbc9682984fdb560717cd3c290d2aa1a102c16173fa5eff2e58"
+    },
+    {
+      "workout": "Full Body Workout",
+      "number": 2,
+      "exercise": "Straight-leg hugs",
+      "video_file": "straight_leg_hugs",
+      "section": "Warm-up",
+      "changes": "Removed locked-knee cue, calf/back strengthening claim, and mandatory foot flexion.",
+      "source_ids": [
+        "hip-conditioning",
+        "safe-exercise"
+      ],
+      "media_review": "Four sampled frames inspected across the referenced clip; descriptive variation checked, not a clinical or frame-by-frame technique certification.",
+      "reviewed_content_sha256": "ad9338ecd3156c5b1b2497e9d6019fa0057fe798322e111eab921e0143194d13"
+    },
+    {
+      "workout": "Full Body Workout",
+      "number": 3,
+      "exercise": "Glute bridges",
+      "video_file": "glute_bridges",
+      "section": "Warm-up",
+      "changes": "Replaced garbled posterior-chain wording and guaranteed ollie power with a specific hip-extension description.",
+      "source_ids": [
+        "exercise-library",
+        "safe-exercise"
+      ],
+      "media_review": "Four sampled frames inspected across the referenced clip; descriptive variation checked, not a clinical or frame-by-frame technique certification.",
+      "reviewed_content_sha256": "5deb87fe05a4df65009bfe48f6ecc02989e23e8897ada7ce02996218a2198b30"
+    },
+    {
+      "workout": "Full Body Workout",
+      "number": 4,
+      "exercise": "Banded glute-bridge abductors",
+      "video_file": "banded_glute_bridge_abductors",
+      "section": "Warm-up",
+      "changes": "Unified instructions across two references to the same video; removed unsupported injury-prevention and direct board-control promises.",
+      "source_ids": [
+        "hip-conditioning",
+        "exercise-library"
+      ],
+      "media_review": "Four sampled frames inspected across the referenced clip; descriptive variation checked, not a clinical or frame-by-frame technique certification.",
+      "reviewed_content_sha256": "ff94fbd81ad3964f64740522df5840728db98438a91f3593b1193add20daa7b3"
+    },
+    {
+      "workout": "Full Body Workout",
+      "number": 5,
+      "exercise": "Ankle circles",
+      "video_file": "ankle_circles",
+      "section": "Warm-up",
+      "changes": "Removed forced end-range, joint decompression, lymphatic-drainage, and injury-risk claims; same technique in all three workouts.",
+      "source_ids": [
+        "ankle-conditioning",
+        "safe-exercise"
+      ],
+      "media_review": "Four sampled frames inspected across the referenced clip; descriptive variation checked, not a clinical or frame-by-frame technique certification.",
+      "reviewed_content_sha256": "3ab342f51f9e12bab27dffcef6fd20b25cb2c9e257b3de397b2a4fdc264f4945"
+    },
+    {
+      "workout": "Full Body Workout",
+      "number": 6,
+      "exercise": "Banded ankle flicks",
+      "video_file": "banded_ankle_flicks",
+      "section": "Warm-up",
+      "changes": "Reclassified resistance work as strength; removed false intrinsic-muscle anatomy and guaranteed sprain prevention.",
+      "source_ids": [
+        "ankle-conditioning",
+        "safe-exercise"
+      ],
+      "media_review": "Four sampled frames inspected across the referenced clip; descriptive variation checked, not a clinical or frame-by-frame technique certification.",
+      "reviewed_content_sha256": "997b56584677a0ee17052d93693aa75ebdce6ae3fc0c291dce1d6f698ec45343"
+    },
+    {
+      "workout": "Full Body Workout",
+      "number": 7,
+      "exercise": "Banded knee drives",
+      "video_file": "banded_knee_drives",
+      "section": "Main",
+      "changes": "Removed anatomical term ankle balance sensors and exact ollie-power claims; replaced mandatory heavier-band progression.",
+      "source_ids": [
+        "exercise-library",
+        "resistance-2026"
+      ],
+      "media_review": "Four sampled frames inspected across the referenced clip; descriptive variation checked, not a clinical or frame-by-frame technique certification.",
+      "reviewed_content_sha256": "e57d13b5baf4dbfa9e17274147857446f4bb5b152b69cd8ba22480b7fc7e26ad"
+    },
+    {
+      "workout": "Full Body Workout",
+      "number": 8,
+      "exercise": "Lateral banded walk",
+      "video_file": "lateral_banded_walk",
+      "section": "Main",
+      "changes": "Unified shared-video technique; replaced knee-injury guarantees with observable alignment cues and moderate preparation volume.",
+      "source_ids": [
+        "hip-conditioning",
+        "resistance-2026"
+      ],
+      "media_review": "Four sampled frames inspected across the referenced clip; descriptive variation checked, not a clinical or frame-by-frame technique certification.",
+      "reviewed_content_sha256": "f72d3a2da3ed27a4a72dc77fe29b8c0159af1010f8e881dc011a9263048f4d56"
+    },
+    {
+      "workout": "Full Body Workout",
+      "number": 9,
+      "exercise": "Balanced RDL pass-through",
+      "video_file": "balanced_rdl_pass_through",
+      "section": "Main",
+      "changes": "Video correction: the dumbbell transfer occurs beneath the raised knee as the skater returns upright, not under the rear leg at the bottom of the hinge. Removed fixed loads.",
+      "source_ids": [
+        "exercise-library",
+        "balance-basics",
+        "resistance-2026"
+      ],
+      "media_review": "Four sampled frames inspected across the referenced clip; descriptive variation checked, not a clinical or frame-by-frame technique certification.",
+      "reviewed_content_sha256": "bdb253e27710123adf6b2730961a26e5a096e28ed98a170ae87deff5aecb6cfb"
+    },
+    {
+      "workout": "Full Body Workout",
+      "number": 10,
+      "exercise": "Banded side leg raise",
+      "video_file": "banded_side_leg_raise",
+      "section": "Main",
+      "changes": "Removed unsupported population-specific hip weakness and knee injury claims.",
+      "source_ids": [
+        "hip-conditioning",
+        "safe-exercise"
+      ],
+      "media_review": "Four sampled frames inspected across the referenced clip; descriptive variation checked, not a clinical or frame-by-frame technique certification.",
+      "reviewed_content_sha256": "37a3a4f3d41b289c003e2143b0e4f70155ab66369eb02a538e9947d16327ca9a"
+    },
+    {
+      "workout": "Full Body Workout",
+      "number": 11,
+      "exercise": "Weighted single-leg balance hold",
+      "video_file": "weighted_single_leg_balance_hold",
+      "section": "Main",
+      "changes": "Corrected false centre-of-gravity mechanism, eliminated fixed-weight prescription and fall-prevention guarantee.",
+      "source_ids": [
+        "balance-basics",
+        "resistance-2026"
+      ],
+      "media_review": "Four sampled frames inspected across the referenced clip; descriptive variation checked, not a clinical or frame-by-frame technique certification.",
+      "reviewed_content_sha256": "ac3c6f3168594ee3cf9a2b3388ec8ced21c6f5b57a1a886013d7b4741aef4ead"
+    },
+    {
+      "workout": "Full Body Workout",
+      "number": 12,
+      "exercise": "Straight-leg hamstring hug",
+      "video_file": "straight_leg_hamstring_hug",
+      "section": "Cool-down",
+      "changes": "Video correction from 16 sampled frames: seated thigh-supported knee extension/hamstring stretch, not supine or a forward reach to the foot. Removed locked-knee cues.",
+      "source_ids": [
+        "hip-conditioning",
+        "safe-exercise"
+      ],
+      "media_review": "Four sampled frames inspected across the referenced clip; descriptive variation checked, not a clinical or frame-by-frame technique certification.",
+      "reviewed_content_sha256": "8f99d8c29c01b30d60264f1564f56982fc161f5ad483cce11c9daf17e7f4ac7a"
+    },
+    {
+      "workout": "Full Body Workout",
+      "number": 13,
+      "exercise": "Calf wall stretch",
+      "video_file": "calf_wall_stretch",
+      "section": "Cool-down",
+      "changes": "Removed Achilles-as-muscle label, forceful stretch cue, and guaranteed push-off/recovery benefits.",
+      "source_ids": [
+        "ankle-conditioning",
+        "safe-exercise"
+      ],
+      "media_review": "Four sampled frames inspected across the referenced clip; descriptive variation checked, not a clinical or frame-by-frame technique certification.",
+      "reviewed_content_sha256": "8860a7f775955d33ec2adb8493afa2a41c5018820c1152d7c9745a39a3d976b1"
+    },
+    {
+      "workout": "Full Body Workout",
+      "number": 14,
+      "exercise": "Figure-four stretch",
+      "video_file": "figure_four_stretch",
+      "section": "Cool-down",
+      "changes": "Corrected hip-flexor/IT-band target claims and removed claimed treatment of hip dysfunction or back pain.",
+      "source_ids": [
+        "hip-conditioning",
+        "safe-exercise"
+      ],
+      "media_review": "Four sampled frames inspected across the referenced clip; descriptive variation checked, not a clinical or frame-by-frame technique certification.",
+      "reviewed_content_sha256": "34323a94c5bb1aa23096144efc2e2577a7e41b379e3a9b540a4d191c8df4c468"
+    },
+    {
+      "workout": "Full Body Workout",
+      "number": 15,
+      "exercise": "Standing crossed-leg hamstring",
+      "video_file": "standing_crossed_leg_hamstring",
+      "section": "Cool-down",
+      "changes": "Removed incorrect front-leg isolation assertion, unsupported calf/back targets and direct board-control claims.",
+      "source_ids": [
+        "hip-conditioning",
+        "safe-exercise"
+      ],
+      "media_review": "Four sampled frames inspected across the referenced clip; descriptive variation checked, not a clinical or frame-by-frame technique certification.",
+      "reviewed_content_sha256": "22f6fb4e077d0fdc9637243c90c1f769b5b6659fc992c1d481eef5bebe9b93fa"
+    },
+    {
+      "workout": "Pop Power",
+      "number": 1,
+      "exercise": "Squat + calf raise hold",
+      "video_file": "squat_calf_raise_hold",
+      "section": "Warm-up",
+      "changes": "Video correction: squat followed by standing heel raise, not a prolonged tiptoe hold in a deep squat. Removed exact pop-mechanics claim and inconsistent hold metadata.",
+      "source_ids": [
+        "exercise-library",
+        "balance-basics"
+      ],
+      "media_review": "Four sampled frames inspected across the referenced clip; descriptive variation checked, not a clinical or frame-by-frame technique certification.",
+      "reviewed_content_sha256": "8ee4c4ff5d2c35021942ab1a3b992f73c611ada0a78991ef7a8f3a294bdde591"
+    },
+    {
+      "workout": "Pop Power",
+      "number": 2,
+      "exercise": "Banded side jumps",
+      "video_file": "banded_side_jumps",
+      "section": "Main",
+      "changes": "Video correction: band is a floor marker, not resistance around the ankles; removed tripping-prone band placement and reduced jumping volume.",
+      "source_ids": [
+        "plyometric-principles",
+        "lateral-jump",
+        "safe-exercise"
+      ],
+      "media_review": "Four sampled frames inspected across the referenced clip; descriptive variation checked, not a clinical or frame-by-frame technique certification.",
+      "reviewed_content_sha256": "c576100b787edf6377d2024012b0d22b7e029f9c769048e63bfb645e14688d61"
+    },
+    {
+      "workout": "Pop Power",
+      "number": 3,
+      "exercise": "Isolated foot banded hi-knee pop-ups",
+      "video_file": "isolated_foot_banded_hi_knee_pop_ups",
+      "section": "Main",
+      "changes": "Removed exact ollie-activation claims and prescribed high-volume explosive progression.",
+      "source_ids": [
+        "plyometric-principles",
+        "resistance-2026"
+      ],
+      "media_review": "Four sampled frames inspected across the referenced clip; descriptive variation checked, not a clinical or frame-by-frame technique certification.",
+      "reviewed_content_sha256": "8c0e2068a23ead42063bd754f3c2ca27d52032a79719a0d17e45a6019f1a3db0"
+    },
+    {
+      "workout": "Pop Power",
+      "number": 4,
+      "exercise": "Jump squats",
+      "video_file": "jump_squats",
+      "section": "Main",
+      "changes": "Reduced fatigue-oriented 12–20-rep jump sets, removed maximum-height demand and guaranteed trick gains.",
+      "source_ids": [
+        "plyometric-principles",
+        "resistance-2026",
+        "lateral-jump"
+      ],
+      "media_review": "Four sampled frames inspected across the referenced clip; descriptive variation checked, not a clinical or frame-by-frame technique certification.",
+      "reviewed_content_sha256": "ebde4c16b86038114a1768cb27749f9dcff071757df990a6e115ac7439a01bd5"
+    },
+    {
+      "workout": "Pop Power",
+      "number": 5,
+      "exercise": "Banded crab squat leaps",
+      "video_file": "banded_crab_squat_leaps",
+      "section": "Main",
+      "changes": "Corrected impossible constant-depth jumping cue, reduced cumulative jump volume, removed carving-mechanics promises.",
+      "source_ids": [
+        "plyometric-principles",
+        "lateral-jump"
+      ],
+      "media_review": "Four sampled frames inspected across the referenced clip; descriptive variation checked, not a clinical or frame-by-frame technique certification.",
+      "reviewed_content_sha256": "31956787e47158eef93208aabfc869a63521771d57b5d2cec08ee761fc259266"
+    },
+    {
+      "workout": "Pop Power",
+      "number": 6,
+      "exercise": "Single foot explosive calf raises",
+      "video_file": "single_foot_explosive_calf_raises",
+      "section": "Main",
+      "changes": "Removed universal explosive-speed prescription and claimed precise ollie-initiation mechanism.",
+      "source_ids": [
+        "ankle-conditioning",
+        "resistance-2026"
+      ],
+      "media_review": "Four sampled frames inspected across the referenced clip; descriptive variation checked, not a clinical or frame-by-frame technique certification.",
+      "reviewed_content_sha256": "8452909b6fd0caef5f26c217ad950168a4f97c898a6e865cb6c283c0e8e63854"
+    },
+    {
+      "workout": "Pop Power",
+      "number": 7,
+      "exercise": "Weighted step ups",
+      "video_file": "weighted_step_ups",
+      "section": "Main",
+      "changes": "Unified shared-video guide; removed fixed 15–30-pound loads and automatic at/above-knee-height progression; corrected descent sequence.",
+      "source_ids": [
+        "step-up",
+        "resistance-2026"
+      ],
+      "media_review": "Four sampled frames inspected across the referenced clip; descriptive variation checked, not a clinical or frame-by-frame technique certification.",
+      "reviewed_content_sha256": "7a01de370e993f2d02404447b55cf2c375d2fc15bb062a0bc3db660a9671dda7"
+    },
+    {
+      "workout": "Pop Power",
+      "number": 8,
+      "exercise": "Alternating step ups with high knees",
+      "video_file": "alternating_step_ups_high_knees",
+      "section": "Main",
+      "changes": "Removed cardiovascular-system muscle label, exact explosive-duration claim, and instruction to preserve power under fatigue.",
+      "source_ids": [
+        "step-up",
+        "safe-exercise"
+      ],
+      "media_review": "Four sampled frames inspected across the referenced clip; descriptive variation checked, not a clinical or frame-by-frame technique certification.",
+      "reviewed_content_sha256": "110c2a3c74524857ce7cd1fcf216af22b9d8b065cb9b73a241ee3fea20e3946f"
+    },
+    {
+      "workout": "Pop Power",
+      "number": 9,
+      "exercise": "Isometric single foot squat holds",
+      "video_file": "isometric_single_foot_squat_holds",
+      "section": "Main",
+      "changes": "Video shows weighted deep single-leg squat; prescription clearly starts with supported shallow holds and removes ambiguous pounds of assistance.",
+      "source_ids": [
+        "exercise-library",
+        "balance-basics",
+        "resistance-2026"
+      ],
+      "media_review": "Four sampled frames inspected across the referenced clip; descriptive variation checked, not a clinical or frame-by-frame technique certification.",
+      "reviewed_content_sha256": "ff57866c70a9ca50a2a9f98d1ad1c0830e73bf2045748bf2d3906f66fbf25bdb"
+    },
+    {
+      "workout": "Pop Power",
+      "number": 10,
+      "exercise": "Mountain climber plank hold with leg kickbacks",
+      "video_file": "mountain_climber_plank_hold_leg_kickbacks",
+      "section": "Main",
+      "changes": "Clarified combined knee-drive/kickback pattern and removed absolute form/performance assertions and high-volume prescription.",
+      "source_ids": [
+        "exercise-library",
+        "safe-exercise"
+      ],
+      "media_review": "Four sampled frames inspected across the referenced clip; descriptive variation checked, not a clinical or frame-by-frame technique certification.",
+      "reviewed_content_sha256": "8ce71c145d4e3432ea4c33e20ebb679c8123beca119ea2b2b6967d5492419fbc"
+    },
+    {
+      "workout": "Pop Power",
+      "number": 11,
+      "exercise": "Mountain climber burnout",
+      "video_file": "mountain_climber_burnout",
+      "section": "Main",
+      "changes": "Removed all-out/maximal-fatigue demand, cardiovascular-system muscle label, and mental-toughness claims.",
+      "source_ids": [
+        "safe-exercise",
+        "resistance-2026"
+      ],
+      "media_review": "Four sampled frames inspected across the referenced clip; descriptive variation checked, not a clinical or frame-by-frame technique certification.",
+      "reviewed_content_sha256": "fcf95b9fa06b1c79d53831877e88ae3c81a8e211506c1f4f3040a44aa441c334"
+    },
+    {
+      "workout": "Mobility & Activation",
+      "number": 1,
+      "exercise": "Kneeling ins and outs",
+      "video_file": "kneeling_ins_and_outs",
+      "section": "Warm-up",
+      "changes": "Video correction: half-kneeling lunge to hamstring rock-back, not lateral kneeling/abduction. Corrected primary mobility targets.",
+      "source_ids": [
+        "hip-conditioning",
+        "safe-exercise"
+      ],
+      "media_review": "Four sampled frames inspected across the referenced clip; descriptive variation checked, not a clinical or frame-by-frame technique certification.",
+      "reviewed_content_sha256": "a2bfd44191eb77572c0f0cdfbb270732f816f0b31eda9ca737e903b32573d9c6"
+    },
+    {
+      "workout": "Mobility & Activation",
+      "number": 2,
+      "exercise": "Knee hug turns",
+      "video_file": "knee_hug_turns",
+      "section": "Warm-up",
+      "changes": "Video correction: supine knee-hug/hip-turn sequence, not a standing step-and-turn. Removed thoracic-spine muscle label and trick-transfer claims.",
+      "source_ids": [
+        "hip-conditioning",
+        "balance-basics"
+      ],
+      "media_review": "Four sampled frames inspected across the referenced clip; descriptive variation checked, not a clinical or frame-by-frame technique certification.",
+      "reviewed_content_sha256": "b882a9440dd1b17197133821f3f3343aaa78922902eb55d24ad9fe2c11bda96c"
+    },
+    {
+      "workout": "Mobility & Activation",
+      "number": 3,
+      "exercise": "Heel floor bridges",
+      "video_file": "heel_floor_bridges",
+      "section": "Warm-up",
+      "changes": "Corrected forced calf/plantar-fascia stretch and explosive-ollie claims.",
+      "source_ids": [
+        "exercise-library",
+        "safe-exercise"
+      ],
+      "media_review": "Four sampled frames inspected across the referenced clip; descriptive variation checked, not a clinical or frame-by-frame technique certification.",
+      "reviewed_content_sha256": "003c1e9dac6de79052da6b523e100eb5a5f6f0cc6741c437661fc1760cad5d2c"
+    },
+    {
+      "workout": "Mobility & Activation",
+      "number": 4,
+      "exercise": "Pigeon bridges",
+      "video_file": "pigeon_bridges",
+      "section": "Warm-up",
+      "changes": "Reclassified loaded bridging as strength; removed hip-flexor stretch and guaranteed imbalance-correction claims.",
+      "source_ids": [
+        "exercise-library",
+        "hip-conditioning"
+      ],
+      "media_review": "Four sampled frames inspected across the referenced clip; descriptive variation checked, not a clinical or frame-by-frame technique certification.",
+      "reviewed_content_sha256": "f7d97bc79712275a05508a123cf4f37630cdad4fa84f209314b70a74ec82b046"
+    },
+    {
+      "workout": "Mobility & Activation",
+      "number": 5,
+      "exercise": "Banded Glute Bridge Abductors",
+      "video_file": "banded_glute_bridge_abductors",
+      "section": "Warm-up",
+      "changes": "Unified instructions across two references to the same video; removed unsupported injury-prevention and direct board-control promises.",
+      "source_ids": [
+        "hip-conditioning",
+        "exercise-library"
+      ],
+      "media_review": "Four sampled frames inspected across the referenced clip; descriptive variation checked, not a clinical or frame-by-frame technique certification.",
+      "reviewed_content_sha256": "d879c2bb2b518cbf152aacf6233595588b60d7c9efd3d4b4af7f740a04f511e1"
+    },
+    {
+      "workout": "Mobility & Activation",
+      "number": 6,
+      "exercise": "Banded abductors with kickouts",
+      "video_file": "banded_abductors_with_kickouts",
+      "section": "Warm-up",
+      "changes": "Video correction: supine banded bridge with alternating knee extension, not the previous standing abduction/ankle-flick description.",
+      "source_ids": [
+        "hip-conditioning",
+        "safe-exercise"
+      ],
+      "media_review": "Four sampled frames inspected across the referenced clip; descriptive variation checked, not a clinical or frame-by-frame technique certification.",
+      "reviewed_content_sha256": "312a41ca71e25b188b87c061c95fd64f5cab51ffe12e866d6a41f72575cbaf44"
+    },
+    {
+      "workout": "Mobility & Activation",
+      "number": 7,
+      "exercise": "1 foot heel bridges",
+      "video_file": "1_foot_heel_bridges",
+      "section": "Warm-up",
+      "changes": "Removed unsupported calf mobility and hip-flexor flexibility claims; reduced preparation volume.",
+      "source_ids": [
+        "exercise-library",
+        "safe-exercise"
+      ],
+      "media_review": "Four sampled frames inspected across the referenced clip; descriptive variation checked, not a clinical or frame-by-frame technique certification.",
+      "reviewed_content_sha256": "5893f5a70f060cac2f5de37b5c1a7c7fe00caa317a32d0502660a449e1943975"
+    },
+    {
+      "workout": "Strength",
+      "number": 1,
+      "exercise": "Thrusters",
+      "video_file": "thrusters",
+      "section": "Main",
+      "changes": "Removed mandatory deep squat, heel-only drive, heavier-is-advanced assumption, and direct ollie-power promise.",
+      "source_ids": [
+        "exercise-library",
+        "resistance-2026"
+      ],
+      "media_review": "Four sampled frames inspected across the referenced clip; descriptive variation checked, not a clinical or frame-by-frame technique certification.",
+      "reviewed_content_sha256": "f6648591fbd52ce3efa52c5379f1c978368d0f119043b073e33644f1bd07bfaa"
+    },
+    {
+      "workout": "Strength",
+      "number": 2,
+      "exercise": "Squat hold and pulses",
+      "video_file": "squat_hold_and_pulses",
+      "section": "Main",
+      "changes": "Video correction: ball-held squat with forward arm reach, not only an unweighted squat pulse. Added optional equipment and removed fatigue-oriented max-depth instructions.",
+      "source_ids": [
+        "exercise-library",
+        "resistance-2026"
+      ],
+      "media_review": "Four sampled frames inspected across the referenced clip; descriptive variation checked, not a clinical or frame-by-frame technique certification.",
+      "reviewed_content_sha256": "4ee9c07c9e226a2e362b6b6802778ffc81e15c1a63a3bf624bf23fd043cc67a3"
+    },
+    {
+      "workout": "Strength",
+      "number": 3,
+      "exercise": "Weighted Crab Walks",
+      "video_file": "weighted_crab_walks",
+      "section": "Main",
+      "changes": "Video correction: upright lateral goblet-squat walk with one dumbbell, not reverse-tabletop walking while holding dumbbells. Corrected equipment and muscle targets.",
+      "source_ids": [
+        "exercise-library",
+        "safe-exercise"
+      ],
+      "media_review": "Four sampled frames inspected across the referenced clip; descriptive variation checked, not a clinical or frame-by-frame technique certification.",
+      "reviewed_content_sha256": "217dc82a5bc0c881e6e19f776344ae99ab514bb0f9d5d95524629f86d75375b2"
+    },
+    {
+      "workout": "Strength",
+      "number": 4,
+      "exercise": "Weighted Lunges",
+      "video_file": "weighted_lunges",
+      "section": "Main",
+      "changes": "Removed rigid knee-over-ankle/90-degree requirements and guaranteed skating transfer.",
+      "source_ids": [
+        "exercise-library",
+        "resistance-2026"
+      ],
+      "media_review": "Four sampled frames inspected across the referenced clip; descriptive variation checked, not a clinical or frame-by-frame technique certification.",
+      "reviewed_content_sha256": "d42ce824f4165531afa2bf44a639bd04145a009627ddf0c976fbcf2908c58ed5"
+    },
+    {
+      "workout": "Strength",
+      "number": 5,
+      "exercise": "Weighted step ups",
+      "video_file": "weighted_step_ups",
+      "section": "Main",
+      "changes": "Unified shared-video guide; removed fixed 15–30-pound loads and automatic at/above-knee-height progression; corrected descent sequence.",
+      "source_ids": [
+        "step-up",
+        "resistance-2026"
+      ],
+      "media_review": "Four sampled frames inspected across the referenced clip; descriptive variation checked, not a clinical or frame-by-frame technique certification.",
+      "reviewed_content_sha256": "7a01de370e993f2d02404447b55cf2c375d2fc15bb062a0bc3db660a9671dda7"
+    },
+    {
+      "workout": "Strength",
+      "number": 6,
+      "exercise": "Weighted side 2 side abductors",
+      "video_file": "weighted_side_to_side_abductors",
+      "section": "Main",
+      "changes": "Video correction: wide-stance lateral lunge with a medicine ball, not standing hip-abduction/stepping with dumbbells. Corrected equipment and primary muscles.",
+      "source_ids": [
+        "hip-conditioning",
+        "resistance-2026"
+      ],
+      "media_review": "Four sampled frames inspected across the referenced clip; descriptive variation checked, not a clinical or frame-by-frame technique certification.",
+      "reviewed_content_sha256": "a210ddc649b977548e9530b3668fa263f2d15bf7d6438a06dcbd0a8027297ba0"
+    },
+    {
+      "workout": "Strength",
+      "number": 7,
+      "exercise": "1 foot balance weight press",
+      "video_file": "1_foot_balance_weight_press",
+      "section": "Main",
+      "changes": "Removed fixed 5–20-pound progression and complex-trick guarantees; corrected primary press muscles.",
+      "source_ids": [
+        "balance-basics",
+        "exercise-library",
+        "resistance-2026"
+      ],
+      "media_review": "Four sampled frames inspected across the referenced clip; descriptive variation checked, not a clinical or frame-by-frame technique certification.",
+      "reviewed_content_sha256": "2560e0c688a449885cf7f44cf2cb9ebce65e030c61519b561bc744dc719e571f"
+    },
+    {
+      "workout": "Strength",
+      "number": 8,
+      "exercise": "Kettle Bell swings",
+      "video_file": "kettle_bell_swings",
+      "section": "Main",
+      "changes": "Video correction: actual demonstration uses a dumbbell despite kettlebell name. Added equipment/grip clarification and skill-based progression; removed high-volume heavy swing demand.",
+      "source_ids": [
+        "kettlebell-basics",
+        "resistance-2026"
+      ],
+      "media_review": "Four sampled frames inspected across the referenced clip; descriptive variation checked, not a clinical or frame-by-frame technique certification.",
+      "reviewed_content_sha256": "36e4c238a76d4f3a794fa0c19dc7a1ea2d911dd5689c87f8e6e6eec1411d97b4"
+    },
+    {
+      "workout": "Core & Stability",
+      "number": 1,
+      "exercise": "Side plank dips",
+      "video_file": "side_plank_dips",
+      "section": "Main",
+      "changes": "Removed contradictory straight-line-through-dip cue, duplicate words, and lower-back injury-prevention guarantee.",
+      "source_ids": [
+        "exercise-library",
+        "safe-exercise"
+      ],
+      "media_review": "Four sampled frames inspected across the referenced clip; descriptive variation checked, not a clinical or frame-by-frame technique certification.",
+      "reviewed_content_sha256": "7ed8066ad75a7581277cdfd53b2e381be923fb2bce18676591128eaf7bc0da4e"
+    },
+    {
+      "workout": "Core & Stability",
+      "number": 2,
+      "exercise": "Banded mountain climbers",
+      "video_file": "banded_mountain_climbers",
+      "section": "Main",
+      "changes": "Removed cardiovascular-system muscle entry, one-second speed demand, and direct kickflip/ollie promises.",
+      "source_ids": [
+        "exercise-library",
+        "resistance-2026"
+      ],
+      "media_review": "Four sampled frames inspected across the referenced clip; descriptive variation checked, not a clinical or frame-by-frame technique certification.",
+      "reviewed_content_sha256": "3fc6a5315363734a7338c37f8066afb8584e2b33d8db090a06f0362ba86330c3"
+    },
+    {
+      "workout": "Core & Stability",
+      "number": 3,
+      "exercise": "Banded Side clams",
+      "video_file": "banded_side_clams",
+      "section": "Main",
+      "changes": "Removed false guaranteed isolation/compensation elimination and knee-protection claim.",
+      "source_ids": [
+        "hip-conditioning",
+        "resistance-2026"
+      ],
+      "media_review": "Four sampled frames inspected across the referenced clip; descriptive variation checked, not a clinical or frame-by-frame technique certification.",
+      "reviewed_content_sha256": "03157c85de6ea7b225264c4f8fb359982bc048495f2666d34b092388e98126fe"
+    },
+    {
+      "workout": "Core & Stability",
+      "number": 4,
+      "exercise": "Adductors with med ball",
+      "video_file": "adductors_with_med_ball",
+      "section": "Main",
+      "changes": "Video correction: supine ball squeeze with a bridge variation. Removed heavier-ball progression and unsupported knee alignment promises.",
+      "source_ids": [
+        "hip-conditioning",
+        "resistance-2026"
+      ],
+      "media_review": "Four sampled frames inspected across the referenced clip; descriptive variation checked, not a clinical or frame-by-frame technique certification.",
+      "reviewed_content_sha256": "abd281587aec228db2eb1fd1183b69dd95b55726aff447e19ad592749988568a"
+    },
+    {
+      "workout": "Core & Stability",
+      "number": 5,
+      "exercise": "Sitting bench pigeon and knee hugs",
+      "video_file": "sitting_bench_pigeons_and_knee_hugs",
+      "section": "Cool-down",
+      "changes": "Clarified two-position duration and removed hip-flexor stretch/guaranteed recovery assertions.",
+      "source_ids": [
+        "hip-conditioning",
+        "safe-exercise"
+      ],
+      "media_review": "Four sampled frames inspected across the referenced clip; descriptive variation checked, not a clinical or frame-by-frame technique certification.",
+      "reviewed_content_sha256": "2e4da9b0a5ed297b66a117d2e33da9235fcc614138a2e649ae630f6687b4fd11"
+    },
+    {
+      "workout": "Pre-Skate Warm-Up",
+      "number": 1,
+      "exercise": "Ankle circles",
+      "video_file": "ankle_circles",
+      "section": "Warm-up",
+      "changes": "Removed forced end-range, joint decompression, lymphatic-drainage, and injury-risk claims; same technique in all three workouts.",
+      "source_ids": [
+        "ankle-conditioning",
+        "safe-exercise"
+      ],
+      "media_review": "Four sampled frames inspected across the referenced clip; descriptive variation checked, not a clinical or frame-by-frame technique certification.",
+      "reviewed_content_sha256": "3ab342f51f9e12bab27dffcef6fd20b25cb2c9e257b3de397b2a4fdc264f4945"
+    },
+    {
+      "workout": "Pre-Skate Warm-Up",
+      "number": 2,
+      "exercise": "Ankle rocks",
+      "video_file": "ankle_rocks",
+      "section": "Warm-up",
+      "changes": "Removed maximal-range requirement and guaranteed board-control effects.",
+      "source_ids": [
+        "ankle-conditioning",
+        "balance-basics"
+      ],
+      "media_review": "Four sampled frames inspected across the referenced clip; descriptive variation checked, not a clinical or frame-by-frame technique certification.",
+      "reviewed_content_sha256": "23dbf1edf57f8f1796075bc27a8f95e43fa027f0e3f2ca7f2c740509fed5c893"
+    },
+    {
+      "workout": "Pre-Skate Warm-Up",
+      "number": 3,
+      "exercise": "Standing weight shifts",
+      "video_file": "standing_weight_shifts",
+      "section": "Warm-up",
+      "changes": "Removed proprioceptors-as-muscles entry and guaranteed fall prevention.",
+      "source_ids": [
+        "balance-basics",
+        "safe-exercise"
+      ],
+      "media_review": "Four sampled frames inspected across the referenced clip; descriptive variation checked, not a clinical or frame-by-frame technique certification.",
+      "reviewed_content_sha256": "08fadb59c444c4f022b395c63ccae3d990c8b2e79c83d2aea37f1346d5c0d08b"
+    },
+    {
+      "workout": "Pre-Skate Warm-Up",
+      "number": 4,
+      "exercise": "Knee hug turns",
+      "video_file": "knee_hug_turns",
+      "section": "Warm-up",
+      "changes": "Video correction: supine knee-hug/hip-turn sequence, not a standing step-and-turn. Removed thoracic-spine muscle label and trick-transfer claims.",
+      "source_ids": [
+        "hip-conditioning",
+        "balance-basics"
+      ],
+      "media_review": "Four sampled frames inspected across the referenced clip; descriptive variation checked, not a clinical or frame-by-frame technique certification.",
+      "reviewed_content_sha256": "b882a9440dd1b17197133821f3f3343aaa78922902eb55d24ad9fe2c11bda96c"
+    },
+    {
+      "workout": "Pre-Skate Warm-Up",
+      "number": 5,
+      "exercise": "Single leg board stance",
+      "video_file": "single_leg_board_stance",
+      "section": "Warm-up",
+      "changes": "Video correction: floor-based single-leg balance, not balance-board training. Removed unnecessary board equipment, unsafe beginner instability, and exact transfer claims.",
+      "source_ids": [
+        "balance-basics",
+        "safe-exercise"
+      ],
+      "media_review": "Four sampled frames inspected across the referenced clip; descriptive variation checked, not a clinical or frame-by-frame technique certification.",
+      "reviewed_content_sha256": "743d1fd0649d1f5411e165b5e015503a8cec808120af2e2257fa00f2f752bdf8"
+    },
+    {
+      "workout": "Pre-Skate Warm-Up",
+      "number": 6,
+      "exercise": "Ice skaters",
+      "video_file": "ice_skaters",
+      "section": "Warm-up",
+      "changes": "Corrected false pumping analogy and reduced jump volume/intensity for a pre-skate warm-up.",
+      "source_ids": [
+        "plyometric-principles",
+        "lateral-jump"
+      ],
+      "media_review": "Four sampled frames inspected across the referenced clip; descriptive variation checked, not a clinical or frame-by-frame technique certification.",
+      "reviewed_content_sha256": "375426a9b024edd35f9d4a54ef33a61eaced21b0207ee3c5e2a5885f20572649"
+    },
+    {
+      "workout": "Pre-Skate Warm-Up",
+      "number": 7,
+      "exercise": "Single leg bounds",
+      "video_file": "single_leg_bounds",
+      "section": "Warm-up",
+      "changes": "Video correction from 16 sampled frames: traveling high-knee bounds with walking resets, not a prescription for repeated maximal same-leg hops. Beginner option is marching.",
+      "source_ids": [
+        "plyometric-principles",
+        "lateral-jump"
+      ],
+      "media_review": "Four sampled frames inspected across the referenced clip; descriptive variation checked, not a clinical or frame-by-frame technique certification.",
+      "reviewed_content_sha256": "956f22f6a66b4e0fe47ffb6431b119dbfdd0ae53db4398252119a444b8c266cc"
+    },
+    {
+      "workout": "Pre-Skate Warm-Up",
+      "number": 8,
+      "exercise": "Lateral banded walk",
+      "video_file": "lateral_banded_walk",
+      "section": "Warm-up",
+      "changes": "Unified shared-video technique; replaced knee-injury guarantees with observable alignment cues and moderate preparation volume.",
+      "source_ids": [
+        "hip-conditioning",
+        "resistance-2026"
+      ],
+      "media_review": "Four sampled frames inspected across the referenced clip; descriptive variation checked, not a clinical or frame-by-frame technique certification.",
+      "reviewed_content_sha256": "1e1e26f2a46f428d009818016427f18fe5b91f2b49b26f7b3c5fe5396dc6ff96"
+    },
+    {
+      "workout": "Pre-Skate Warm-Up",
+      "number": 9,
+      "exercise": "Calf raises",
+      "video_file": "calf_raises",
+      "section": "Warm-up",
+      "changes": "Reduced pre-skate fatigue volume and removed guaranteed impact absorption/push-off improvements.",
+      "source_ids": [
+        "ankle-conditioning",
+        "safe-exercise"
+      ],
+      "media_review": "Four sampled frames inspected across the referenced clip; descriptive variation checked, not a clinical or frame-by-frame technique certification.",
+      "reviewed_content_sha256": "9297c99261829b3d8600d8b322ad5c58814bff93f5e6326752ea0647a72bf554"
+    },
+    {
+      "workout": "Pre-Skate Warm-Up",
+      "number": 10,
+      "exercise": "Balance board tilts",
+      "video_file": "balance_board_tilts",
+      "section": "Warm-up",
+      "changes": "Removed proprioceptors muscle label, guaranteed reaction-time/fall-risk effects and automatic skate-transfer assertion.",
+      "source_ids": [
+        "balance-basics",
+        "safe-exercise"
+      ],
+      "media_review": "Four sampled frames inspected across the referenced clip; descriptive variation checked, not a clinical or frame-by-frame technique certification.",
+      "reviewed_content_sha256": "d8dcee71f946e71958d65af9e85073cf52ae689ba232a8ed6c80cf78239b36ab"
+    },
+    {
+      "workout": "Post-Skate Cool-Down",
+      "number": 1,
+      "exercise": "Calf wall stretch",
+      "video_file": "calf_wall_stretch",
+      "section": "Cool-down",
+      "changes": "Removed Achilles-as-muscle label, forceful stretch cue, and guaranteed push-off/recovery benefits.",
+      "source_ids": [
+        "ankle-conditioning",
+        "safe-exercise"
+      ],
+      "media_review": "Four sampled frames inspected across the referenced clip; descriptive variation checked, not a clinical or frame-by-frame technique certification.",
+      "reviewed_content_sha256": "8860a7f775955d33ec2adb8493afa2a41c5018820c1152d7c9745a39a3d976b1"
+    },
+    {
+      "workout": "Post-Skate Cool-Down",
+      "number": 2,
+      "exercise": "Calf and ankle stretch",
+      "video_file": "calf_and_ankle_stretch",
+      "section": "Cool-down",
+      "changes": "Video correction: standing split-stance bent-knee calf stretch, not interchangeable seated or foot-elevated positions. Removed cramp and tendon-treatment claims.",
+      "source_ids": [
+        "ankle-conditioning",
+        "safe-exercise"
+      ],
+      "media_review": "Four sampled frames inspected across the referenced clip; descriptive variation checked, not a clinical or frame-by-frame technique certification.",
+      "reviewed_content_sha256": "8cb7af2fb0dd0949036e138024191c677a863a98f620eded9ecf3a7362788d21"
+    },
+    {
+      "workout": "Post-Skate Cool-Down",
+      "number": 3,
+      "exercise": "Hip flexor stretch",
+      "video_file": "hip_flexor_stretch",
+      "section": "Cool-down",
+      "changes": "Removed unsupported core target, strong stretch demand, and guaranteed prevention of back pain or compensation.",
+      "source_ids": [
+        "hip-conditioning",
+        "safe-exercise"
+      ],
+      "media_review": "Four sampled frames inspected across the referenced clip; descriptive variation checked, not a clinical or frame-by-frame technique certification.",
+      "reviewed_content_sha256": "a426de6e510d8c0cf4e1078834abe765b27b027068f38e6a9dc1f7bbf22f517d"
+    },
+    {
+      "workout": "Post-Skate Cool-Down",
+      "number": 4,
+      "exercise": "Standing crossed-leg hamstring",
+      "video_file": "standing_crossed_leg_hamstring",
+      "section": "Cool-down",
+      "changes": "Removed incorrect front-leg isolation assertion, unsupported calf/back targets and direct board-control claims.",
+      "source_ids": [
+        "hip-conditioning",
+        "safe-exercise"
+      ],
+      "media_review": "Four sampled frames inspected across the referenced clip; descriptive variation checked, not a clinical or frame-by-frame technique certification.",
+      "reviewed_content_sha256": "22f6fb4e077d0fdc9637243c90c1f769b5b6659fc992c1d481eef5bebe9b93fa"
+    },
+    {
+      "workout": "Post-Skate Cool-Down",
+      "number": 5,
+      "exercise": "Flamingo stretch",
+      "video_file": "flamingo_stretch",
+      "section": "Cool-down",
+      "changes": "Removed broad hip-flexor target and guaranteed knee-pain/performance benefits; made support explicit.",
+      "source_ids": [
+        "knee-conditioning",
+        "safe-exercise"
+      ],
+      "media_review": "Four sampled frames inspected across the referenced clip; descriptive variation checked, not a clinical or frame-by-frame technique certification.",
+      "reviewed_content_sha256": "301bb76ec963599ea8cfa512e3888b1161208da296859fcaaa1e2e9aeb8df7aa"
+    },
+    {
+      "workout": "Post-Skate Cool-Down",
+      "number": 6,
+      "exercise": "Figure-four stretch",
+      "video_file": "figure_four_stretch",
+      "section": "Cool-down",
+      "changes": "Corrected hip-flexor/IT-band target claims and removed claimed treatment of hip dysfunction or back pain.",
+      "source_ids": [
+        "hip-conditioning",
+        "safe-exercise"
+      ],
+      "media_review": "Four sampled frames inspected across the referenced clip; descriptive variation checked, not a clinical or frame-by-frame technique certification.",
+      "reviewed_content_sha256": "34323a94c5bb1aa23096144efc2e2577a7e41b379e3a9b540a4d191c8df4c468"
+    },
+    {
+      "workout": "Post-Skate Cool-Down",
+      "number": 7,
+      "exercise": "Ankle circles",
+      "video_file": "ankle_circles",
+      "section": "Cool-down",
+      "changes": "Removed forced end-range, joint decompression, lymphatic-drainage, and injury-risk claims; same technique in all three workouts.",
+      "source_ids": [
+        "ankle-conditioning",
+        "safe-exercise"
+      ],
+      "media_review": "Four sampled frames inspected across the referenced clip; descriptive variation checked, not a clinical or frame-by-frame technique certification.",
+      "reviewed_content_sha256": "9bc346c78ffbbac989a2ae4012d937d33fe31f0d5f0512be6c2ed81bceb9ab7d"
+    }
+  ],
+  "catalog_sha256": "6043b800a869e90ee4e5cca3d8a2c32a689757d0d8a92da6923733511e04940e"
+}

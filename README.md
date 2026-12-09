@@ -1,287 +1,132 @@
-# SkateFit Content Repository
+# SkateFit shared content
 
-This repository contains all dynamic content for the SkateFit iOS app, including workout data, onboarding content, and exercise videos. Content is served directly to the app via GitHub's raw file hosting, enabling instant updates without app store submissions.
+This repository is the shared workout and demonstration-video source for [SkateFit iOS](https://github.com/banddude/skatefit-ios) and [SkateFit Android](https://github.com/banddude/skatefit-android-prototype). The iOS app is native SwiftUI; the Android app is Flutter. Both consume the same catalog. This repository does not contain an account service, user analytics, personal workout records, or a health-data backend.
 
-## 🏗️ Repository Structure
+The current reviewed catalog has **7 workouts, 63 exercise entries, and 54 distinct referenced videos**. Review scope, corrected errors, sources, and remaining limits are recorded in [docs/content-audit.md](docs/content-audit.md). Existing files under `videos/` and `android_videos/` include unused or alternate clips; their mere presence does not mean that the apps use them.
 
-```
-skate-fit-files/
-├── workouts.json          # Complete workout database
-├── onboarding.json        # Onboarding flow content
-├── PRIVACY_POLICY.md      # App privacy policy
-├── videos/                # Exercise demonstration videos
-│   ├── ankle_circles.mp4  # Individual exercise videos
-│   ├── glute_bridges.mp4  # Organized by exercise name
-│   └── ...                # 50+ exercise demonstrations
-├── screenshots/           # App Store screenshots
-│   ├── 01_workout_browser.png    # iPhone screenshots
-│   ├── iPad_01_onboarding.png    # iPad screenshots
-│   └── ...                       # Marketing assets
-├── docs/                  # Website files (GitHub Pages)
-│   ├── index.html         # SkateFit website homepage
-│   ├── styles.css         # Website styling
-│   ├── script.js          # Website interactivity
-│   └── skater_icon.png    # Website logo
-└── README.md              # This documentation
-```
+## Files
 
-## 📋 Content Files
+| Path | Purpose |
+|---|---|
+| `workouts.json` | The canonical JSON array consumed by both apps |
+| `onboarding.json` | Optional onboarding copy used by the iOS content service |
+| `videos/` | Canonical MP4 demonstrations, stored using Git LFS |
+| `android_videos/` | Older alternate encodings; current Android uses the canonical `videos/` paths |
+| `catalog/sources.json` | Reference IDs, URLs, and the claims each source supports |
+| `catalog/content-review.json` | Review coverage and content hashes for every exercise entry |
+| `catalog/video-manifest.json` | Canonical-video paths, pointer hashes, and verified media hashes / metadata |
+| `scripts/validate_content.py` | Catalog, metadata, asset-reference, and review-integrity validation |
+| `tests/` | Validator regression tests |
+| `docs/` | Public website, privacy pages, and content review documentation |
 
-### `workouts.json`
-Complete database of skateboarding-specific fitness workouts.
+## Catalog contract
 
-**Structure:**
+`workouts.json` is a **top-level array**, not an object containing `workouts` or `sections`. Exercises are ordered within each workout and each has a `section` string.
+
 ```json
-{
-  "workouts": [
-    {
-      "id": "balance-core-strength",
-      "name": "Balance & Core Strength",
-      "description": "Build the foundational stability...",
-      "difficulty": "beginner",
-      "estimatedDuration": 25,
-      "sections": {
-        "warmUp": [
-          {
-            "name": "Ankle Circles",
-            "videoFileName": "ankle_circles.mp4",
-            "instructions": {
-              "beginner": "10 reps each direction",
-              "intermediate": "15 reps each direction", 
-              "advanced": "20 reps each direction"
-            }
-          }
-        ],
-        "mainWorkout": [...],
-        "coolDown": [...]
+[
+  {
+    "name": "Example Workout",
+    "icon": "figure.run",
+    "color": "blue",
+    "content_revision": 1,
+    "description": "A brief description of the actual training focus.",
+    "guidance": ["How to select exercises, rest, and progress."],
+    "safety_notes": ["Use a comfortable range and stop for pain."],
+    "body_parts": ["legs", "hips"],
+    "training_goals": ["board_control"],
+    "source_ids": ["safe-exercise"],
+    "exercises": [
+      {
+        "section": "Main",
+        "move": "Example movement",
+        "description": "A concise, concrete movement description.",
+        "detailed_description": "Setup, movement, and control cues in plain language.",
+        "json_file": "example_movement.json",
+        "video_file": "example_movement",
+        "beginner": "6 reps per side (1 set; easier variation allowed)",
+        "intermediate": "8 reps per side (2 sets)",
+        "advanced": "10 reps per side (2 sets)",
+        "target_muscles": ["glutes", "quadriceps"],
+        "equipment": "none",
+        "exercise_type": "strength",
+        "duration_per_rep": "Controlled movement and return",
+        "skateboarding_benefit": "General conditioning context, without a promised trick outcome.",
+        "safety_notes": ["Use a support if needed."],
+        "body_parts": ["legs", "glutes"],
+        "source_ids": ["exercise-library"]
       }
-    }
-  ]
-}
-```
-
-**Key Features:**
-- **3 Difficulty Levels**: Beginner, Intermediate, Advanced
-- **Structured Workouts**: Warm-up → Main → Cool-down
-- **Exercise Instructions**: Specific reps/duration per difficulty
-- **Video Integration**: Direct links to demonstration videos
-- **Metadata**: Duration estimates, descriptions, categories
-
-### `onboarding.json` 
-Dynamic onboarding flow content for new users.
-
-**Structure:**
-```json
-{
-  "onboarding": {
-    "welcome": {
-      "title": "Welcome to SkateFit",
-      "description": "Build the strength, balance and mobility...",
-      "features": [...]
-    },
-    "difficulty": {
-      "title": "Difficulty Levels", 
-      "cards": [...]
-    },
-    "equipment": {
-      "title": "What You'll Need",
-      "cards": [...]
-    },
-    "tutorial": {
-      "title": "Using Your Workouts",
-      "cards": [...]
-    }
+    ]
   }
-}
+]
 ```
 
-**Content Sections:**
-- **Welcome Screen**: App introduction and value proposition
-- **Difficulty Guide**: Explanation of beginner/intermediate/advanced levels
-- **Equipment Overview**: Required equipment with alternatives
-- **Tutorial**: How to navigate and use workout videos
+This example documents field shape; `example_movement.mp4` is not an actual asset.
 
-## 🌐 Website
+### Identity and compatibility
 
-The `docs/` folder contains a professional website for the SkateFit app, hosted via GitHub Pages.
+- Keep workout names stable. Both apps use normalized names as saved-library identities unless an explicit `id` is supplied. Renaming a workout or adding an `id` requires an app migration so favorites and playlists remain attached.
+- `video_file` is a safe basename without `.mp4`. It maps to `videos/<video_file>.mp4`. Shared filenames deliberately share a single cache entry and a single reviewed movement description.
+- `json_file` is a legacy identifier. Separate per-exercise JSON files are not required or fetched by the current apps.
+- Optional `description`, `guidance`, `safety_notes`, `body_parts`, `training_goals`, `source_ids`, and `content_revision` extend the existing contract. Old app versions ignore fields they do not decode.
+- `target_muscles` is an array of strings. `equipment` remains a string. Unknown optional metadata must not crash app decoding.
+- Workout `body_parts` overrides derived exercise categories. Canonical values are `core`, `legs`, `glutes`, `ankles`, `hips`, `full_body`, and `upper_body`.
+- Goal values remain `higher_pop`, `manuals`, `360s`, `transition_skating`, `landing_stability`, `push_power`, `board_control`, and `injury_prevention`. They organize browsing, not measured outcomes. Updated apps label the compatibility value `injury_prevention` as **Movement Preparation**.
+- `duration_per_rep` is human-readable pace guidance, not a numeric timer. A hold, repetition, step, and entire set are different units. Neither this field nor an exercise count provides an accurate total workout duration. Actual session records use the app's active elapsed time, not this catalog.
 
-**Website URL**: [https://banddude.github.io/skate-fit-files/](https://banddude.github.io/skate-fit-files/)
+### Content revision
 
-### Website Features
-- **Professional Design**: Modern, responsive layout optimized for all devices
-- **App Marketing**: Hero section with feature highlights and App Store download
-- **Screenshot Gallery**: Interactive showcase of iPhone and iPad app screenshots  
-- **Privacy Focus**: Dedicated section highlighting zero data collection
-- **SEO Optimized**: Proper meta tags and structured content for search engines
+Every workout carries the same nonnegative integer `content_revision`. An absent revision in a legacy catalog means `0`. This reviewed catalog is revision `1`.
 
-### Website Files
-- `index.html` - Homepage with all sections and content
-- `styles.css` - Responsive CSS with clean, professional styling
-- `script.js` - Interactive elements and smooth scrolling navigation
-- `skater_icon.png` - SkateFit logo used throughout the website
+Increment the revision on **all** workouts when publishing content corrections. Updated apps can then prefer a newer bundled catalog over an older cached copy during an offline upgrade, and reject a stale network response. A mixture of revision numbers in one file is invalid. Update both app bundles to the exact canonical file when releasing a content change.
 
-## 🎥 Video Content
+## Content delivery and offline behavior
 
-### Video Organization
-Videos are organized by workout section and named to match the `videoFileName` field in workout JSON data.
+The apps fetch the catalog over HTTPS:
 
-### Video Specifications
-- **Format**: MP4 (H.264)
-- **Resolution**: 1080p preferred, 720p minimum
-- **Aspect Ratio**: 16:9 or 9:16 (portrait)
-- **Duration**: 15-60 seconds per exercise
-- **File Size**: <50MB per video for fast loading
+- [Workout JSON](https://raw.githubusercontent.com/banddude/skate-fit-files/main/workouts.json)
+- [Onboarding JSON](https://raw.githubusercontent.com/banddude/skate-fit-files/main/onboarding.json)
 
-### Naming Convention
-```
-exercise_name.mp4                    # Standard format
-ankle_circles.mp4                    # Example
-banded_glute_bridge_abductors.mp4   # Multi-word exercises
+Video bytes come from GitHub's LFS media endpoint:
+
+```text
+https://media.githubusercontent.com/media/banddude/skate-fit-files/main/videos/<video_file>.mp4
 ```
 
-## 🚀 Content Delivery
+A raw Git URL may return a short LFS pointer instead of an MP4. Do not treat a successful HTTP status alone as proof that a playable video was downloaded. The clients validate and cache video content. Bundled catalog instructions are available offline; a video must already be downloaded to play offline. Downloads are subject to network, storage, and operating-system constraints.
 
-### How It Works
-1. **iOS App Requests**: App fetches content via HTTPS GET requests
-2. **GitHub Serves**: Content delivered via `raw.githubusercontent.com`
-3. **Cache Busting**: Timestamp parameters ensure fresh content
-4. **Local Fallback**: App includes backup content for offline use
+The website under `docs/` is published separately using GitHub Pages. Public app availability, releases, and device support should be stated only when verified. Do not add invented launch dates, download counts, subscriptions, or analytics claims.
 
-### API Endpoints
-```
-# Workout data
-https://raw.githubusercontent.com/banddude/skate-fit-files/main/workouts.json
+## Reviewing and changing content
 
-# Onboarding content  
-https://raw.githubusercontent.com/banddude/skate-fit-files/main/onboarding.json
+1. Inspect the existing entry and the actual referenced video. A filename can describe the movement inaccurately.
+2. Check anatomy, equipment, movement setup, progression, and claims against appropriate sources. Use concrete cues and distinguish a demonstrated variation from a simpler starting option.
+3. Keep workout identities and video paths stable unless an explicit migration is part of the change.
+4. Update `catalog/content-review.json`, including the edited entry's canonical JSON SHA-256 and the final catalog-file SHA-256. Source IDs must resolve in `catalog/sources.json`.
+5. Increment the catalog revision consistently, run validation and tests, and review a pull request before merging.
+6. Synchronize the reviewed file into both app bundles and run each app's decoder and UI regressions.
 
-# Video streaming
-https://raw.githubusercontent.com/banddude/skate-fit-files/main/videos/[filename].mp4
-```
+### Validation
 
-### Cache Management
-- **App-Side Caching**: iOS app caches content locally
-- **Cache Invalidation**: Timestamp-based cache busting
-- **Update Frequency**: Content refreshed on app launch and pull-to-refresh
+Python 3's standard library is sufficient. In a normal repository checkout:
 
-## ✏️ Content Management
-
-### Editing Workflow
-1. **Edit JSON Files**: Modify workout or onboarding content
-2. **Validate JSON**: Ensure proper JSON syntax and structure  
-3. **Commit Changes**: Push to main branch
-4. **Auto-Deploy**: Changes are immediately available to app users
-
-### JSON Validation
-```bash
-# Validate JSON syntax
-cat workouts.json | python -m json.tool > /dev/null && echo "Valid JSON" || echo "Invalid JSON"
-
-# Pretty format JSON
-cat workouts.json | python -m json.tool > workouts_formatted.json
+```sh
+python3 scripts/validate_content.py
+python3 -m unittest discover -s tests -v
 ```
 
-### Content Guidelines
+No LFS media download is needed for CI reference validation: the validator checks tracked video paths and blob SHAs using `git ls-files -s`. It compares referenced pointer SHAs with the reviewed manifest and verifies that each pointer matches the recorded media hash and size. For an intentionally text-only audit checkout, the explicit snapshot mode can be used:
 
-#### Workout Content
-- **Clear Descriptions**: Concise but informative exercise descriptions
-- **Consistent Naming**: Use underscores for video filenames
-- **Difficulty Scaling**: Ensure beginner/intermediate/advanced progressions make sense
-- **Duration Accuracy**: Test and verify estimated workout durations
-
-#### Onboarding Content
-- **Marketing Focus**: Emphasize benefits and value proposition
-- **User-Friendly Language**: Avoid technical jargon
-- **Motivational Tone**: Encourage users to start their fitness journey
-- **Clear Instructions**: Simple, actionable guidance
-
-## 🎯 Content Strategy
-
-### Workout Categories
-- **Balance & Stability**: Core skateboarding skills
-- **Strength Training**: Functional movement patterns  
-- **Mobility & Flexibility**: Injury prevention and recovery
-- **Sport-Specific**: Skateboarding movement preparation
-
-### Content Principles
-- **Skateboarding-Specific**: All exercises relate to skateboarding performance
-- **Progressive Difficulty**: Clear progression from beginner to advanced
-- **Equipment Accessible**: Focus on commonly available equipment
-- **Time Efficient**: 25-35 minute sessions for busy schedules
-
-## 📊 Analytics & Insights
-
-### Content Performance
-Track which workouts and exercises are most popular to inform content strategy:
-- **Workout Completion Rates**: Which workouts users finish
-- **Difficulty Distribution**: Most popular difficulty levels
-- **Exercise Engagement**: Which videos get watched completely
-
-### Content Updates
-- **Seasonal Content**: New workouts for specific skateboarding seasons
-- **User Feedback**: Incorporate user requests and suggestions
-- **Equipment Variations**: Adapt to trending fitness equipment
-- **Progressive Updates**: Gradually increase workout complexity
-
-## 🛠️ Technical Specifications
-
-### JSON Schema Requirements
-```json
-{
-  "workout": {
-    "required": ["id", "name", "difficulty", "sections"],
-    "properties": {
-      "id": {"type": "string"},
-      "name": {"type": "string"}, 
-      "difficulty": {"enum": ["beginner", "intermediate", "advanced"]},
-      "sections": {
-        "required": ["warmUp", "mainWorkout", "coolDown"]
-      }
-    }
-  }
-}
+```sh
+python3 scripts/validate_content.py --asset-manifest catalog/video-manifest.json
 ```
 
-### File Size Limits
-- **JSON Files**: <1MB each (for fast parsing)
-- **Video Files**: <50MB each (for reasonable download times)
-- **Total Repository**: <1GB (GitHub LFS recommended for large videos)
+Snapshot mode verifies references against the recorded path inventory; it does not prove live media availability. The December 2026 review separately downloaded and inspected all 54 referenced clips. Future video changes require another media review.
 
-### Version Control
-- **Main Branch**: Production content served to live app
-- **Feature Branches**: For testing new content before release
-- **Semantic Commits**: Clear commit messages for content changes
+## Editorial boundaries
 
-## 🚨 Content Moderation
+The repetition and hold options are general adult-fitness starting suggestions, not an individual rehabilitation plan. Fitness improvements, skating skill, injury risk, and recovery vary. Sources informing broad guidance do not endorse SkateFit or prove that a given drill causes a specific trick improvement. Use the [full review](docs/content-audit.md) for evidence scope and limitations.
 
-### Quality Standards
-- **Professional Videos**: Clear demonstrations with proper form
-- **Safe Exercises**: All movements reviewed for injury risk
-- **Appropriate Content**: Family-friendly, suitable for all ages
-- **Brand Consistency**: Maintains SkateFit brand voice and values
+The title “Full Body Workout” is retained to preserve existing saved references, but its current exercises primarily cover hips, legs, ankles, and trunk control. Its description makes that focus clear. A balanced strength program also needs appropriate upper-body work.
 
-### Review Process
-1. **Content Creation**: Draft new workouts or onboarding content
-2. **Technical Review**: Validate JSON structure and video quality
-3. **Fitness Review**: Ensure exercise safety and effectiveness
-4. **Brand Review**: Verify consistent messaging and tone
-5. **Deploy**: Commit to main branch for immediate app delivery
-
-## 📞 Support
-
-### Content Issues
-For problems with workout data, videos, or onboarding content:
-- **GitHub Issues**: Report bugs or content errors
-- **Content Requests**: Suggest new workouts or improvements
-- **Technical Issues**: App loading or parsing problems
-
-### Contributors
-- **Mike Shaffer**: Primary content curator and app developer
-- **Fitness Consultants**: Exercise design and safety review
-- **Video Production**: Professional exercise demonstrations
-
----
-
-**📱 Companion App**: [SkateFit iOS App](https://github.com/your-username/skatefit-ios)
-
-*Dynamic content delivery for the skateboarding fitness community.*
+Use [GitHub issues](https://github.com/banddude/skate-fit-files/issues) for content errors. Include the workout, exercise, and the statement or video segment that needs review.

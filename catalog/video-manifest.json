@@ -1,0 +1,899 @@
+{
+  "schema_version": 2,
+  "source_commit": "53d55343a1863c223ebf00d545225825400618f2",
+  "videos": [
+    {
+      "path": "videos/1_foot_balance_weight_press.mp4",
+      "git_blob_sha": "5e67056f4426606b4d7d460abcb6c1b0960876f9",
+      "media": {
+        "sha256": "30c01bab4255ace7412b5a3e31fbf4d7b419cf3e5d10ca83954d75a2c6cee3b1",
+        "bytes": 5235631,
+        "duration_seconds": 28.7,
+        "video_codec": "h264",
+        "width": 1080,
+        "height": 1920,
+        "pixel_format": "yuv420p",
+        "source_url": "https://media.githubusercontent.com/media/banddude/skate-fit-files/53d55343a1863c223ebf00d545225825400618f2/videos/1_foot_balance_weight_press.mp4",
+        "sampled_frames_reviewed": 4,
+        "review_scope": "Movement variation and equipment compared with text; not a frame-by-frame or clinical technique certification."
+      }
+    },
+    {
+      "path": "videos/1_foot_heel_bridges.mp4",
+      "git_blob_sha": "e652276071c80698148f205c474e80c5be9c1aa2",
+      "media": {
+        "sha256": "f292988b59504a31c47ff66b5fa1b8b58dc2b9b21f2f27863edb90b14fa3364d",
+        "bytes": 3127229,
+        "duration_seconds": 20.033333,
+        "video_codec": "h264",
+        "width": 1080,
+        "height": 1920,
+        "pixel_format": "yuv420p",
+        "source_url": "https://media.githubusercontent.com/media/banddude/skate-fit-files/53d55343a1863c223ebf00d545225825400618f2/videos/1_foot_heel_bridges.mp4",
+        "sampled_frames_reviewed": 4,
+        "review_scope": "Movement variation and equipment compared with text; not a frame-by-frame or clinical technique certification."
+      }
+    },
+    {
+      "path": "videos/adductors_with_med_ball.mp4",
+      "git_blob_sha": "e200c85f6f18351cae443ce772fbe2cd8cf84a1f",
+      "media": {
+        "sha256": "ca70d78ca2567c3c116c24e31958151d4d9c71422997bfb1b65594ec3d54a13d",
+        "bytes": 2633689,
+        "duration_seconds": 18.233333,
+        "video_codec": "h264",
+        "width": 1080,
+        "height": 1920,
+        "pixel_format": "yuv420p",
+        "source_url": "https://media.githubusercontent.com/media/banddude/skate-fit-files/53d55343a1863c223ebf00d545225825400618f2/videos/adductors_with_med_ball.mp4",
+        "sampled_frames_reviewed": 4,
+        "review_scope": "Movement variation and equipment compared with text; not a frame-by-frame or clinical technique certification."
+      }
+    },
+    {
+      "path": "videos/alternating_step_ups_high_knees.mp4",
+      "git_blob_sha": "4305a6d674da2ffba8e05cbfee5f6f4611687d09",
+      "media": {
+        "sha256": "3729e2a1ce21ee110bc8b4fbacc53b5de03f7d9e55cb41a3fa0a91860db2f2c1",
+        "bytes": 4914986,
+        "duration_seconds": 25.516667,
+        "video_codec": "h264",
+        "width": 1080,
+        "height": 1920,
+        "pixel_format": "yuv420p",
+        "source_url": "https://media.githubusercontent.com/media/banddude/skate-fit-files/53d55343a1863c223ebf00d545225825400618f2/videos/alternating_step_ups_high_knees.mp4",
+        "sampled_frames_reviewed": 4,
+        "review_scope": "Movement variation and equipment compared with text; not a frame-by-frame or clinical technique certification."
+      }
+    },
+    {
+      "path": "videos/ankle_circles.mp4",
+      "git_blob_sha": "6926df7f1917597de9aaef87afcf7d448bbd5c9b",
+      "media": {
+        "sha256": "82343728940fed22da012e0b1ddc2704949eac31605d29edacd22b274abe96dc",
+        "bytes": 2259537,
+        "duration_seconds": 12.566667,
+        "video_codec": "h264",
+        "width": 1080,
+        "height": 1920,
+        "pixel_format": "yuv420p",
+        "source_url": "https://media.githubusercontent.com/media/banddude/skate-fit-files/53d55343a1863c223ebf00d545225825400618f2/videos/ankle_circles.mp4",
+        "sampled_frames_reviewed": 4,
+        "review_scope": "Movement variation and equipment compared with text; not a frame-by-frame or clinical technique certification."
+      }
+    },
+    {
+      "path": "videos/ankle_rocks.mp4",
+      "git_blob_sha": "1fe260ece65a8f46cae30885429c045f913a6fce",
+      "media": {
+        "sha256": "6bdd3e1fb5d548b4b6564053ac9e0138de20f8a45e8cac658a412404449c2df2",
+        "bytes": 3416824,
+        "duration_seconds": 18.033333,
+        "video_codec": "h264",
+        "width": 1080,
+        "height": 1920,
+        "pixel_format": "yuv420p",
+        "source_url": "https://media.githubusercontent.com/media/banddude/skate-fit-files/53d55343a1863c223ebf00d545225825400618f2/videos/ankle_rocks.mp4",
+        "sampled_frames_reviewed": 4,
+        "review_scope": "Movement variation and equipment compared with text; not a frame-by-frame or clinical technique certification."
+      }
+    },
+    {
+      "path": "videos/balance_board_tilts.mp4",
+      "git_blob_sha": "378cf776bf6d215b7b7d65d97023ad42cddd23cc",
+      "media": {
+        "sha256": "1d0c30f53619207b113e489d14f07dc4d2b0dfa8cff264198a801bcbd626371b",
+        "bytes": 7397591,
+        "duration_seconds": 38.166667,
+        "video_codec": "h264",
+        "width": 1080,
+        "height": 1920,
+        "pixel_format": "yuv420p",
+        "source_url": "https://media.githubusercontent.com/media/banddude/skate-fit-files/53d55343a1863c223ebf00d545225825400618f2/videos/balance_board_tilts.mp4",
+        "sampled_frames_reviewed": 4,
+        "review_scope": "Movement variation and equipment compared with text; not a frame-by-frame or clinical technique certification."
+      }
+    },
+    {
+      "path": "videos/balanced_rdl_pass_through.mp4",
+      "git_blob_sha": "d21d1910c367c44eef903c4d4ea3273a044d7085",
+      "media": {
+        "sha256": "e4a12bd05849d74d2f296bc68af6c6f526df5499a85a9abcc9fb1a3aea3b9f3e",
+        "bytes": 7778213,
+        "duration_seconds": 44.9,
+        "video_codec": "h264",
+        "width": 1080,
+        "height": 1920,
+        "pixel_format": "yuv420p",
+        "source_url": "https://media.githubusercontent.com/media/banddude/skate-fit-files/53d55343a1863c223ebf00d545225825400618f2/videos/balanced_rdl_pass_through.mp4",
+        "sampled_frames_reviewed": 4,
+        "review_scope": "Movement variation and equipment compared with text; not a frame-by-frame or clinical technique certification."
+      }
+    },
+    {
+      "path": "videos/banded_abductors_with_kickouts.mp4",
+      "git_blob_sha": "29d1e5d673ebf526e3f2e39ffbb03c9b6c41ef7c",
+      "media": {
+        "sha256": "7e8debf719c586ffee773537baf193af74bd718934b95853324652993ed6ed19",
+        "bytes": 3228298,
+        "duration_seconds": 21.533333,
+        "video_codec": "h264",
+        "width": 1080,
+        "height": 1920,
+        "pixel_format": "yuv420p",
+        "source_url": "https://media.githubusercontent.com/media/banddude/skate-fit-files/53d55343a1863c223ebf00d545225825400618f2/videos/banded_abductors_with_kickouts.mp4",
+        "sampled_frames_reviewed": 4,
+        "review_scope": "Movement variation and equipment compared with text; not a frame-by-frame or clinical technique certification."
+      }
+    },
+    {
+      "path": "videos/banded_ankle_flicks.mp4",
+      "git_blob_sha": "f60e1dfcc50b6c807e2929aea698229003a65874",
+      "media": {
+        "sha256": "ba72e7e2c285a6c9b8070eff45826cd33ab4c70b450fe97af9d8606c7a518c6e",
+        "bytes": 2145442,
+        "duration_seconds": 14.766667,
+        "video_codec": "h264",
+        "width": 1080,
+        "height": 1920,
+        "pixel_format": "yuv420p",
+        "source_url": "https://media.githubusercontent.com/media/banddude/skate-fit-files/53d55343a1863c223ebf00d545225825400618f2/videos/banded_ankle_flicks.mp4",
+        "sampled_frames_reviewed": 4,
+        "review_scope": "Movement variation and equipment compared with text; not a frame-by-frame or clinical technique certification."
+      }
+    },
+    {
+      "path": "videos/banded_crab_squat_leaps.mp4",
+      "git_blob_sha": "85c6a7073a0c212339492f7fb23343213e1cd394",
+      "media": {
+        "sha256": "e3be0c6fc44bfa3cb2f330bfbdf9e6805048d623542f8341504aed3a9d2d153f",
+        "bytes": 4655242,
+        "duration_seconds": 24.633333,
+        "video_codec": "h264",
+        "width": 1080,
+        "height": 1920,
+        "pixel_format": "yuv420p",
+        "source_url": "https://media.githubusercontent.com/media/banddude/skate-fit-files/53d55343a1863c223ebf00d545225825400618f2/videos/banded_crab_squat_leaps.mp4",
+        "sampled_frames_reviewed": 4,
+        "review_scope": "Movement variation and equipment compared with text; not a frame-by-frame or clinical technique certification."
+      }
+    },
+    {
+      "path": "videos/banded_glute_bridge_abductors.mp4",
+      "git_blob_sha": "6faa26e82e7460ce74d0dd9f8d92b50c16388b6e",
+      "media": {
+        "sha256": "fa3bbe72e3163d8c1bcdc227c36fdf092b52fd12922445a29b8728d19e015205",
+        "bytes": 2671286,
+        "duration_seconds": 23.766667,
+        "video_codec": "h264",
+        "width": 1080,
+        "height": 1920,
+        "pixel_format": "yuv420p",
+        "source_url": "https://media.githubusercontent.com/media/banddude/skate-fit-files/53d55343a1863c223ebf00d545225825400618f2/videos/banded_glute_bridge_abductors.mp4",
+        "sampled_frames_reviewed": 4,
+        "review_scope": "Movement variation and equipment compared with text; not a frame-by-frame or clinical technique certification."
+      }
+    },
+    {
+      "path": "videos/banded_knee_drives.mp4",
+      "git_blob_sha": "685b31b73648b44d1dfc260dac1c86006fa15155",
+      "media": {
+        "sha256": "5a356a3a35a660e53265164a70ecf01ff875a7d2995a2d6764d860c0d1269e7b",
+        "bytes": 2394292,
+        "duration_seconds": 12.666667,
+        "video_codec": "h264",
+        "width": 1080,
+        "height": 1920,
+        "pixel_format": "yuv420p",
+        "source_url": "https://media.githubusercontent.com/media/banddude/skate-fit-files/53d55343a1863c223ebf00d545225825400618f2/videos/banded_knee_drives.mp4",
+        "sampled_frames_reviewed": 4,
+        "review_scope": "Movement variation and equipment compared with text; not a frame-by-frame or clinical technique certification."
+      }
+    },
+    {
+      "path": "videos/banded_mountain_climbers.mp4",
+      "git_blob_sha": "ef8ba675eb276950a0364ce3950a3945a8b01493",
+      "media": {
+        "sha256": "d80959f6e1072359405e56aef614a5f78b0304888f2c01c8607bdc451fc9c19d",
+        "bytes": 2564365,
+        "duration_seconds": 15.066667,
+        "video_codec": "h264",
+        "width": 1080,
+        "height": 1920,
+        "pixel_format": "yuv420p",
+        "source_url": "https://media.githubusercontent.com/media/banddude/skate-fit-files/53d55343a1863c223ebf00d545225825400618f2/videos/banded_mountain_climbers.mp4",
+        "sampled_frames_reviewed": 4,
+        "review_scope": "Movement variation and equipment compared with text; not a frame-by-frame or clinical technique certification."
+      }
+    },
+    {
+      "path": "videos/banded_side_clams.mp4",
+      "git_blob_sha": "d1716a18483b531bcb8dfa320c9a1e026ae04a2c",
+      "media": {
+        "sha256": "0e5d96a7c7eaa62d6f46a181c755698b57be00c025c924890320d911d0d8a428",
+        "bytes": 2251676,
+        "duration_seconds": 15.966667,
+        "video_codec": "h264",
+        "width": 1080,
+        "height": 1920,
+        "pixel_format": "yuv420p",
+        "source_url": "https://media.githubusercontent.com/media/banddude/skate-fit-files/53d55343a1863c223ebf00d545225825400618f2/videos/banded_side_clams.mp4",
+        "sampled_frames_reviewed": 4,
+        "review_scope": "Movement variation and equipment compared with text; not a frame-by-frame or clinical technique certification."
+      }
+    },
+    {
+      "path": "videos/banded_side_jumps.mp4",
+      "git_blob_sha": "58ae56b5de53bbb748c821e4602f2bcad0766b97",
+      "media": {
+        "sha256": "7073b6c6df116027f33e876aebc9cf1ff200726d94fb0a12e5e7307102b4933d",
+        "bytes": 3320817,
+        "duration_seconds": 16.766667,
+        "video_codec": "h264",
+        "width": 1080,
+        "height": 1920,
+        "pixel_format": "yuv420p",
+        "source_url": "https://media.githubusercontent.com/media/banddude/skate-fit-files/53d55343a1863c223ebf00d545225825400618f2/videos/banded_side_jumps.mp4",
+        "sampled_frames_reviewed": 4,
+        "review_scope": "Movement variation and equipment compared with text; not a frame-by-frame or clinical technique certification."
+      }
+    },
+    {
+      "path": "videos/banded_side_leg_raise.mp4",
+      "git_blob_sha": "6490f0652b3251ae89762ddeec1bc4d787c3a91e",
+      "media": {
+        "sha256": "b0b03ca6e3d2d29b1389376f238837f8c8f7827f48759eed669524c04125b935",
+        "bytes": 4235464,
+        "duration_seconds": 27.266667,
+        "video_codec": "h264",
+        "width": 1080,
+        "height": 1920,
+        "pixel_format": "yuv420p",
+        "source_url": "https://media.githubusercontent.com/media/banddude/skate-fit-files/53d55343a1863c223ebf00d545225825400618f2/videos/banded_side_leg_raise.mp4",
+        "sampled_frames_reviewed": 4,
+        "review_scope": "Movement variation and equipment compared with text; not a frame-by-frame or clinical technique certification."
+      }
+    },
+    {
+      "path": "videos/box_jumps.mp4",
+      "git_blob_sha": "d1e4c0821fec028ee6a14b5dbd1ae57ce6df56f7"
+    },
+    {
+      "path": "videos/calf_and_ankle_stretch.mp4",
+      "git_blob_sha": "8a5d7dbfde45f6195f26b063b78b1d1e8194c6ed",
+      "media": {
+        "sha256": "bd7400a9ccf7239083c5cb91bf152238fb77ae9b53b9725278438aaac0d90fc8",
+        "bytes": 2350791,
+        "duration_seconds": 14.466667,
+        "video_codec": "h264",
+        "width": 1080,
+        "height": 1920,
+        "pixel_format": "yuv420p",
+        "source_url": "https://media.githubusercontent.com/media/banddude/skate-fit-files/53d55343a1863c223ebf00d545225825400618f2/videos/calf_and_ankle_stretch.mp4",
+        "sampled_frames_reviewed": 4,
+        "review_scope": "Movement variation and equipment compared with text; not a frame-by-frame or clinical technique certification."
+      }
+    },
+    {
+      "path": "videos/calf_raises.mp4",
+      "git_blob_sha": "d65030009fe2ee47fc16d5635c440176e069ca4a",
+      "media": {
+        "sha256": "91d097d81cfaea0ae009239e816469539d74ac35c8faf6e13dc7370972b0eb61",
+        "bytes": 1928274,
+        "duration_seconds": 11.1,
+        "video_codec": "h264",
+        "width": 1080,
+        "height": 1920,
+        "pixel_format": "yuv420p",
+        "source_url": "https://media.githubusercontent.com/media/banddude/skate-fit-files/53d55343a1863c223ebf00d545225825400618f2/videos/calf_raises.mp4",
+        "sampled_frames_reviewed": 4,
+        "review_scope": "Movement variation and equipment compared with text; not a frame-by-frame or clinical technique certification."
+      }
+    },
+    {
+      "path": "videos/calf_wall_stretch.mp4",
+      "git_blob_sha": "412904665aa0132194b536138830554b417a9d80",
+      "media": {
+        "sha256": "e994fb9400c3eb257d70fdc983a43e5fda56525b3ea6563e09597ada677413bf",
+        "bytes": 1669889,
+        "duration_seconds": 15.4,
+        "video_codec": "h264",
+        "width": 1080,
+        "height": 1920,
+        "pixel_format": "yuv420p",
+        "source_url": "https://media.githubusercontent.com/media/banddude/skate-fit-files/53d55343a1863c223ebf00d545225825400618f2/videos/calf_wall_stretch.mp4",
+        "sampled_frames_reviewed": 4,
+        "review_scope": "Movement variation and equipment compared with text; not a frame-by-frame or clinical technique certification."
+      }
+    },
+    {
+      "path": "videos/export_to_sdr.applescript",
+      "git_blob_sha": "c4ca62fa11ad011451eee034336dfb378268ae3d"
+    },
+    {
+      "path": "videos/figure_four_stretch.mp4",
+      "git_blob_sha": "e6422fe8a49cd370e7296cb52dbbda6b0a92fc4f",
+      "media": {
+        "sha256": "878bca88a2e0feb97b93fa66e5b1a4492c3b4c100675fea8a27191cf05f40efc",
+        "bytes": 3723693,
+        "duration_seconds": 30.2,
+        "video_codec": "h264",
+        "width": 1080,
+        "height": 1920,
+        "pixel_format": "yuv420p",
+        "source_url": "https://media.githubusercontent.com/media/banddude/skate-fit-files/53d55343a1863c223ebf00d545225825400618f2/videos/figure_four_stretch.mp4",
+        "sampled_frames_reviewed": 4,
+        "review_scope": "Movement variation and equipment compared with text; not a frame-by-frame or clinical technique certification."
+      }
+    },
+    {
+      "path": "videos/flamingo_stretch.mp4",
+      "git_blob_sha": "27dfd095593c2d710727cb9898de0382cd820813",
+      "media": {
+        "sha256": "3baf3d5277c07a9fda5a691fcdc9cc27aabc9321febcefb179fa1f28b7523633",
+        "bytes": 2184696,
+        "duration_seconds": 12.066667,
+        "video_codec": "h264",
+        "width": 1080,
+        "height": 1920,
+        "pixel_format": "yuv420p",
+        "source_url": "https://media.githubusercontent.com/media/banddude/skate-fit-files/53d55343a1863c223ebf00d545225825400618f2/videos/flamingo_stretch.mp4",
+        "sampled_frames_reviewed": 4,
+        "review_scope": "Movement variation and equipment compared with text; not a frame-by-frame or clinical technique certification."
+      }
+    },
+    {
+      "path": "videos/glute_bridges.mp4",
+      "git_blob_sha": "473dbc56c7ad01680352120eb97952018bc9feca",
+      "media": {
+        "sha256": "adbcd49c19b9c318f48d3c3273ac9cdc2ebdfc67ec9f4773111eea2dbbe8406a",
+        "bytes": 1738417,
+        "duration_seconds": 13.466667,
+        "video_codec": "h264",
+        "width": 1080,
+        "height": 1920,
+        "pixel_format": "yuv420p",
+        "source_url": "https://media.githubusercontent.com/media/banddude/skate-fit-files/53d55343a1863c223ebf00d545225825400618f2/videos/glute_bridges.mp4",
+        "sampled_frames_reviewed": 4,
+        "review_scope": "Movement variation and equipment compared with text; not a frame-by-frame or clinical technique certification."
+      }
+    },
+    {
+      "path": "videos/heel_floor_bridges.mp4",
+      "git_blob_sha": "03496275fa06c9c8b89d2c81b3ee35ecfc260f73",
+      "media": {
+        "sha256": "b48d610bfba70e72992032d2efa62fe189cc70491a604322b5f7e783c5894019",
+        "bytes": 1867207,
+        "duration_seconds": 13.1,
+        "video_codec": "h264",
+        "width": 1080,
+        "height": 1920,
+        "pixel_format": "yuv420p",
+        "source_url": "https://media.githubusercontent.com/media/banddude/skate-fit-files/53d55343a1863c223ebf00d545225825400618f2/videos/heel_floor_bridges.mp4",
+        "sampled_frames_reviewed": 4,
+        "review_scope": "Movement variation and equipment compared with text; not a frame-by-frame or clinical technique certification."
+      }
+    },
+    {
+      "path": "videos/heel_to_toe_walk.mp4",
+      "git_blob_sha": "82eef5538f4f113ec122561bf6b0515194b482c2"
+    },
+    {
+      "path": "videos/hip_flexor_stretch.mp4",
+      "git_blob_sha": "e7d39f47702cdc232b622cad602cdf53f95afd36",
+      "media": {
+        "sha256": "1933189b20e28efdd6767c4cbc84cd11d66239eab690de392c8e1f8db5acd596",
+        "bytes": 2869737,
+        "duration_seconds": 18.1,
+        "video_codec": "h264",
+        "width": 1080,
+        "height": 1920,
+        "pixel_format": "yuv420p",
+        "source_url": "https://media.githubusercontent.com/media/banddude/skate-fit-files/53d55343a1863c223ebf00d545225825400618f2/videos/hip_flexor_stretch.mp4",
+        "sampled_frames_reviewed": 4,
+        "review_scope": "Movement variation and equipment compared with text; not a frame-by-frame or clinical technique certification."
+      }
+    },
+    {
+      "path": "videos/ice_skaters.mp4",
+      "git_blob_sha": "0ba6e261d02be2a7bdc9881534c8fe8b9dbacfe2",
+      "media": {
+        "sha256": "08b1b2173b17ab913b48254d7f40c26107d00db842cb931bc72e695f231ce74c",
+        "bytes": 4445035,
+        "duration_seconds": 19.666667,
+        "video_codec": "h264",
+        "width": 1080,
+        "height": 1920,
+        "pixel_format": "yuv420p",
+        "source_url": "https://media.githubusercontent.com/media/banddude/skate-fit-files/53d55343a1863c223ebf00d545225825400618f2/videos/ice_skaters.mp4",
+        "sampled_frames_reviewed": 4,
+        "review_scope": "Movement variation and equipment compared with text; not a frame-by-frame or clinical technique certification."
+      }
+    },
+    {
+      "path": "videos/isolated_foot_banded_hi_knee_pop_ups.mp4",
+      "git_blob_sha": "493270a0a4bc784a1615a95dcc5c160157441bc1",
+      "media": {
+        "sha256": "670b8937a163333db2f97a6f3b9414e62608c520b2fea89bcc6a1b79ed7dd340",
+        "bytes": 4530996,
+        "duration_seconds": 23.916667,
+        "video_codec": "h264",
+        "width": 1080,
+        "height": 1920,
+        "pixel_format": "yuv420p",
+        "source_url": "https://media.githubusercontent.com/media/banddude/skate-fit-files/53d55343a1863c223ebf00d545225825400618f2/videos/isolated_foot_banded_hi_knee_pop_ups.mp4",
+        "sampled_frames_reviewed": 4,
+        "review_scope": "Movement variation and equipment compared with text; not a frame-by-frame or clinical technique certification."
+      }
+    },
+    {
+      "path": "videos/isometric_single_foot_squat_holds.mp4",
+      "git_blob_sha": "30a20e444d751497574e24d961f52fdffe25d893",
+      "media": {
+        "sha256": "58b4064305c055b0db71501dacbae72bbb523ea632a7d4c3cd02a363dffb4d5d",
+        "bytes": 4841884,
+        "duration_seconds": 25.133333,
+        "video_codec": "h264",
+        "width": 1080,
+        "height": 1920,
+        "pixel_format": "yuv420p",
+        "source_url": "https://media.githubusercontent.com/media/banddude/skate-fit-files/53d55343a1863c223ebf00d545225825400618f2/videos/isometric_single_foot_squat_holds.mp4",
+        "sampled_frames_reviewed": 4,
+        "review_scope": "Movement variation and equipment compared with text; not a frame-by-frame or clinical technique certification."
+      }
+    },
+    {
+      "path": "videos/jump_squats.mp4",
+      "git_blob_sha": "9f6b1d3f76294aea25123f0059718082e6ca2098",
+      "media": {
+        "sha256": "6faa3c6abeef6ecb7316e0ab034e5a116d62a177a1cb8b4896435d10f38b542f",
+        "bytes": 2590843,
+        "duration_seconds": 13.55,
+        "video_codec": "h264",
+        "width": 1080,
+        "height": 1920,
+        "pixel_format": "yuv420p",
+        "source_url": "https://media.githubusercontent.com/media/banddude/skate-fit-files/53d55343a1863c223ebf00d545225825400618f2/videos/jump_squats.mp4",
+        "sampled_frames_reviewed": 4,
+        "review_scope": "Movement variation and equipment compared with text; not a frame-by-frame or clinical technique certification."
+      }
+    },
+    {
+      "path": "videos/kettle_bell_swings.mp4",
+      "git_blob_sha": "ad03735c1394a9fc5b27ee71e94156144ceda3ae",
+      "media": {
+        "sha256": "ffa862dc54dbf186c322dc17b8268cee60e24581012537917b430011aedb63c9",
+        "bytes": 2729996,
+        "duration_seconds": 13.1,
+        "video_codec": "h264",
+        "width": 1080,
+        "height": 1920,
+        "pixel_format": "yuv420p",
+        "source_url": "https://media.githubusercontent.com/media/banddude/skate-fit-files/53d55343a1863c223ebf00d545225825400618f2/videos/kettle_bell_swings.mp4",
+        "sampled_frames_reviewed": 4,
+        "review_scope": "Movement variation and equipment compared with text; not a frame-by-frame or clinical technique certification."
+      }
+    },
+    {
+      "path": "videos/knee_hug_turns.mp4",
+      "git_blob_sha": "4ff60617e490ec7b898f061389850d79c79b6b95",
+      "media": {
+        "sha256": "f055b3a1a6582b4a4846ef777e3d6ecad8cb72796427c775d1b81a43c76d65d1",
+        "bytes": 2605012,
+        "duration_seconds": 16.333333,
+        "video_codec": "h264",
+        "width": 1080,
+        "height": 1920,
+        "pixel_format": "yuv420p",
+        "source_url": "https://media.githubusercontent.com/media/banddude/skate-fit-files/53d55343a1863c223ebf00d545225825400618f2/videos/knee_hug_turns.mp4",
+        "sampled_frames_reviewed": 4,
+        "review_scope": "Movement variation and equipment compared with text; not a frame-by-frame or clinical technique certification."
+      }
+    },
+    {
+      "path": "videos/knee_lifts.mp4",
+      "git_blob_sha": "fa1583839b5799dec5bf41ecf44b8276c1bec5d0"
+    },
+    {
+      "path": "videos/kneeling_ins_and_outs.mp4",
+      "git_blob_sha": "0485b0e6ba743efbe606808ad18f0b6bb90e8973",
+      "media": {
+        "sha256": "e3884cb605ce495dc82e5be7ed1af789875789d7b60ca461f22972b21821d11c",
+        "bytes": 3723901,
+        "duration_seconds": 21.3,
+        "video_codec": "h264",
+        "width": 1080,
+        "height": 1920,
+        "pixel_format": "yuv420p",
+        "source_url": "https://media.githubusercontent.com/media/banddude/skate-fit-files/53d55343a1863c223ebf00d545225825400618f2/videos/kneeling_ins_and_outs.mp4",
+        "sampled_frames_reviewed": 4,
+        "review_scope": "Movement variation and equipment compared with text; not a frame-by-frame or clinical technique certification."
+      }
+    },
+    {
+      "path": "videos/lateral_banded_walk.mp4",
+      "git_blob_sha": "173d6b66da245182b8cfaaffbdc7942eddf08cf6",
+      "media": {
+        "sha256": "5d07be69f070eb19a8aecf6b861fc1edad3b95f7de6d132bcd95b8716d3b1707",
+        "bytes": 3678417,
+        "duration_seconds": 18.233333,
+        "video_codec": "h264",
+        "width": 1080,
+        "height": 1920,
+        "pixel_format": "yuv420p",
+        "source_url": "https://media.githubusercontent.com/media/banddude/skate-fit-files/53d55343a1863c223ebf00d545225825400618f2/videos/lateral_banded_walk.mp4",
+        "sampled_frames_reviewed": 4,
+        "review_scope": "Movement variation and equipment compared with text; not a frame-by-frame or clinical technique certification."
+      }
+    },
+    {
+      "path": "videos/lay_back_knee_hugs.mp4",
+      "git_blob_sha": "2213b2fec05a3505b7e3c8ad9026cdbf9bf0d223",
+      "media": {
+        "sha256": "a8dafa7a4288f7c8ab63695117d089e90378b67b74288c74d3a8701f6f8f8d97",
+        "bytes": 2350442,
+        "duration_seconds": 15.2,
+        "video_codec": "h264",
+        "width": 1080,
+        "height": 1920,
+        "pixel_format": "yuv420p",
+        "source_url": "https://media.githubusercontent.com/media/banddude/skate-fit-files/53d55343a1863c223ebf00d545225825400618f2/videos/lay_back_knee_hugs.mp4",
+        "sampled_frames_reviewed": 4,
+        "review_scope": "Movement variation and equipment compared with text; not a frame-by-frame or clinical technique certification."
+      }
+    },
+    {
+      "path": "videos/mountain_climber_burnout.mp4",
+      "git_blob_sha": "b1c5b5dd93034a971b23d30d18c17fac5819e45d",
+      "media": {
+        "sha256": "8b936873d6305e90f3f6aa83becdbe89d450f994592cc291c2349609385bc5df",
+        "bytes": 3809193,
+        "duration_seconds": 19.933333,
+        "video_codec": "h264",
+        "width": 1080,
+        "height": 1920,
+        "pixel_format": "yuv420p",
+        "source_url": "https://media.githubusercontent.com/media/banddude/skate-fit-files/53d55343a1863c223ebf00d545225825400618f2/videos/mountain_climber_burnout.mp4",
+        "sampled_frames_reviewed": 4,
+        "review_scope": "Movement variation and equipment compared with text; not a frame-by-frame or clinical technique certification."
+      }
+    },
+    {
+      "path": "videos/mountain_climber_plank_hold_leg_kickbacks.mp4",
+      "git_blob_sha": "a465a4c51907fcabc5dcb8bcc80124fa94d43331",
+      "media": {
+        "sha256": "6077cebc87e79876c49aa53cff752b92693051639bdc45f4d588a185d3b42d73",
+        "bytes": 4610728,
+        "duration_seconds": 23.366667,
+        "video_codec": "h264",
+        "width": 1080,
+        "height": 1920,
+        "pixel_format": "yuv420p",
+        "source_url": "https://media.githubusercontent.com/media/banddude/skate-fit-files/53d55343a1863c223ebf00d545225825400618f2/videos/mountain_climber_plank_hold_leg_kickbacks.mp4",
+        "sampled_frames_reviewed": 4,
+        "review_scope": "Movement variation and equipment compared with text; not a frame-by-frame or clinical technique certification."
+      }
+    },
+    {
+      "path": "videos/pigeon_bridges.mp4",
+      "git_blob_sha": "25618e055af6fe85f3efb8b356be1b50969819ac",
+      "media": {
+        "sha256": "46abc8c07d342b90face8b1b68abd5ee1f265e7640e31ae833ee17f08d169f79",
+        "bytes": 2177539,
+        "duration_seconds": 15.066667,
+        "video_codec": "h264",
+        "width": 1080,
+        "height": 1920,
+        "pixel_format": "yuv420p",
+        "source_url": "https://media.githubusercontent.com/media/banddude/skate-fit-files/53d55343a1863c223ebf00d545225825400618f2/videos/pigeon_bridges.mp4",
+        "sampled_frames_reviewed": 4,
+        "review_scope": "Movement variation and equipment compared with text; not a frame-by-frame or clinical technique certification."
+      }
+    },
+    {
+      "path": "videos/side_plank_dips.mp4",
+      "git_blob_sha": "b21d9b0e7d6b9ac4e15343f3b596cd665da6930e",
+      "media": {
+        "sha256": "d20fff92cafb32455d1d23a35df5941dab8ce7042e49cbca068e07221ec150b4",
+        "bytes": 2415285,
+        "duration_seconds": 14.366667,
+        "video_codec": "h264",
+        "width": 1080,
+        "height": 1920,
+        "pixel_format": "yuv420p",
+        "source_url": "https://media.githubusercontent.com/media/banddude/skate-fit-files/53d55343a1863c223ebf00d545225825400618f2/videos/side_plank_dips.mp4",
+        "sampled_frames_reviewed": 4,
+        "review_scope": "Movement variation and equipment compared with text; not a frame-by-frame or clinical technique certification."
+      }
+    },
+    {
+      "path": "videos/single_foot_explosive_calf_raises.mp4",
+      "git_blob_sha": "6d0d6b21ddefc2a4cef34036ef0eb1d713270cc1",
+      "media": {
+        "sha256": "8ffcbe2769fd114ea612673ca9fcad778379a7f4454e4fb67f7b6bfaa263b2e6",
+        "bytes": 2833586,
+        "duration_seconds": 15.35,
+        "video_codec": "h264",
+        "width": 1080,
+        "height": 1920,
+        "pixel_format": "yuv420p",
+        "source_url": "https://media.githubusercontent.com/media/banddude/skate-fit-files/53d55343a1863c223ebf00d545225825400618f2/videos/single_foot_explosive_calf_raises.mp4",
+        "sampled_frames_reviewed": 4,
+        "review_scope": "Movement variation and equipment compared with text; not a frame-by-frame or clinical technique certification."
+      }
+    },
+    {
+      "path": "videos/single_leg_board_stance.mp4",
+      "git_blob_sha": "04cccd5b521a5aedaa30a9f702662c7c709c6f76",
+      "media": {
+        "sha256": "2557d26f250dd362705fa521c50d2a91330c04eb2014d494c5de525028e78129",
+        "bytes": 2244283,
+        "duration_seconds": 14.033333,
+        "video_codec": "h264",
+        "width": 1080,
+        "height": 1920,
+        "pixel_format": "yuv420p",
+        "source_url": "https://media.githubusercontent.com/media/banddude/skate-fit-files/53d55343a1863c223ebf00d545225825400618f2/videos/single_leg_board_stance.mp4",
+        "sampled_frames_reviewed": 4,
+        "review_scope": "Movement variation and equipment compared with text; not a frame-by-frame or clinical technique certification."
+      }
+    },
+    {
+      "path": "videos/single_leg_bounds.mp4",
+      "git_blob_sha": "df31ab7ddfb3b32ffc15676b72e5b887e09e403f",
+      "media": {
+        "sha256": "9ce3f7c24d9a7545954623487e2a74107e8309443c3c6eaf028a51971d61b186",
+        "bytes": 2945378,
+        "duration_seconds": 16.033333,
+        "video_codec": "h264",
+        "width": 1080,
+        "height": 1920,
+        "pixel_format": "yuv420p",
+        "source_url": "https://media.githubusercontent.com/media/banddude/skate-fit-files/53d55343a1863c223ebf00d545225825400618f2/videos/single_leg_bounds.mp4",
+        "sampled_frames_reviewed": 16,
+        "review_scope": "Movement variation and equipment compared with text; not a frame-by-frame or clinical technique certification."
+      }
+    },
+    {
+      "path": "videos/single_leg_catch_and_throw.mp4",
+      "git_blob_sha": "fecd13fb0763c429397728787d9b14c43370a0ce"
+    },
+    {
+      "path": "videos/sitting_bench_pigeons_and_knee_hugs.mp4",
+      "git_blob_sha": "f0126120c57923a2f791b3f25df7cd721e2942a5",
+      "media": {
+        "sha256": "786d72096162818046fed79dffb654b386fa4e3a6eb72f42ca55d2ab1023cbbb",
+        "bytes": 4025714,
+        "duration_seconds": 24.266667,
+        "video_codec": "h264",
+        "width": 1080,
+        "height": 1920,
+        "pixel_format": "yuv420p",
+        "source_url": "https://media.githubusercontent.com/media/banddude/skate-fit-files/53d55343a1863c223ebf00d545225825400618f2/videos/sitting_bench_pigeons_and_knee_hugs.mp4",
+        "sampled_frames_reviewed": 4,
+        "review_scope": "Movement variation and equipment compared with text; not a frame-by-frame or clinical technique certification."
+      }
+    },
+    {
+      "path": "videos/squat_calf_raise_hold.mp4",
+      "git_blob_sha": "7dc030b698543bdac38897382ec21a0c8e6fd148",
+      "media": {
+        "sha256": "b15c61466e87902f34c3dd1aaf9ffb53e1e1f26be517be5f5442b7298baf56f4",
+        "bytes": 2246438,
+        "duration_seconds": 12.583333,
+        "video_codec": "h264",
+        "width": 1080,
+        "height": 1920,
+        "pixel_format": "yuv420p",
+        "source_url": "https://media.githubusercontent.com/media/banddude/skate-fit-files/53d55343a1863c223ebf00d545225825400618f2/videos/squat_calf_raise_hold.mp4",
+        "sampled_frames_reviewed": 4,
+        "review_scope": "Movement variation and equipment compared with text; not a frame-by-frame or clinical technique certification."
+      }
+    },
+    {
+      "path": "videos/squat_hold_and_pulses.mp4",
+      "git_blob_sha": "a6a97e8075fc1273691a16c5b01c22685d858842",
+      "media": {
+        "sha256": "b739937c0de447e54e915cf9350f49647f64cdbe8d1c03723ec1b333035604e6",
+        "bytes": 2116749,
+        "duration_seconds": 13.933333,
+        "video_codec": "h264",
+        "width": 1080,
+        "height": 1920,
+        "pixel_format": "yuv420p",
+        "source_url": "https://media.githubusercontent.com/media/banddude/skate-fit-files/53d55343a1863c223ebf00d545225825400618f2/videos/squat_hold_and_pulses.mp4",
+        "sampled_frames_reviewed": 4,
+        "review_scope": "Movement variation and equipment compared with text; not a frame-by-frame or clinical technique certification."
+      }
+    },
+    {
+      "path": "videos/standing_crossed_leg_hamstring.mp4",
+      "git_blob_sha": "949b4a9706dd1dc043d81972ea6ff815f10aca25",
+      "media": {
+        "sha256": "bf2c7f50dd24d4b2133b1da53c3648a4f5647609ee5390f32b2e79e8a2963bfb",
+        "bytes": 3036171,
+        "duration_seconds": 18.533333,
+        "video_codec": "h264",
+        "width": 1080,
+        "height": 1920,
+        "pixel_format": "yuv420p",
+        "source_url": "https://media.githubusercontent.com/media/banddude/skate-fit-files/53d55343a1863c223ebf00d545225825400618f2/videos/standing_crossed_leg_hamstring.mp4",
+        "sampled_frames_reviewed": 4,
+        "review_scope": "Movement variation and equipment compared with text; not a frame-by-frame or clinical technique certification."
+      }
+    },
+    {
+      "path": "videos/standing_weight_shifts.mp4",
+      "git_blob_sha": "597fd7df788762a1879cbf8fee4adcbb34bc8249",
+      "media": {
+        "sha256": "139602eedd352d257dd4bcf4169327ffbeaf802360aa0b43f0f04181b9f8c682",
+        "bytes": 3704815,
+        "duration_seconds": 16.533333,
+        "video_codec": "h264",
+        "width": 1080,
+        "height": 1920,
+        "pixel_format": "yuv420p",
+        "source_url": "https://media.githubusercontent.com/media/banddude/skate-fit-files/53d55343a1863c223ebf00d545225825400618f2/videos/standing_weight_shifts.mp4",
+        "sampled_frames_reviewed": 4,
+        "review_scope": "Movement variation and equipment compared with text; not a frame-by-frame or clinical technique certification."
+      }
+    },
+    {
+      "path": "videos/straight_leg_hamstring_hug.mp4",
+      "git_blob_sha": "57675de048eff1c656018f5ca0252db04ba810e4",
+      "media": {
+        "sha256": "52e6f192d02105c44b8e41d012b35b85970d07495b5fdb9b3ba9b0d4fa27e642",
+        "bytes": 1987443,
+        "duration_seconds": 16.166667,
+        "video_codec": "h264",
+        "width": 1080,
+        "height": 1920,
+        "pixel_format": "yuv420p",
+        "source_url": "https://media.githubusercontent.com/media/banddude/skate-fit-files/53d55343a1863c223ebf00d545225825400618f2/videos/straight_leg_hamstring_hug.mp4",
+        "sampled_frames_reviewed": 16,
+        "review_scope": "Movement variation and equipment compared with text; not a frame-by-frame or clinical technique certification."
+      }
+    },
+    {
+      "path": "videos/straight_leg_hugs.mp4",
+      "git_blob_sha": "0778fc32425f80a5afaad78cb8a65da559417f6c",
+      "media": {
+        "sha256": "e928f3ce50375f7609a4f5a47f7b24b5252af02376a8bb94479d3988f5e05fb4",
+        "bytes": 3064445,
+        "duration_seconds": 17.966667,
+        "video_codec": "h264",
+        "width": 1080,
+        "height": 1920,
+        "pixel_format": "yuv420p",
+        "source_url": "https://media.githubusercontent.com/media/banddude/skate-fit-files/53d55343a1863c223ebf00d545225825400618f2/videos/straight_leg_hugs.mp4",
+        "sampled_frames_reviewed": 4,
+        "review_scope": "Movement variation and equipment compared with text; not a frame-by-frame or clinical technique certification."
+      }
+    },
+    {
+      "path": "videos/thrusters.mp4",
+      "git_blob_sha": "37dcbb06359521cd2bccb497e431bbb2a6aafdef",
+      "media": {
+        "sha256": "a6370572712a85c45d10878aeaf051de450944b3a50e46e2892de3c9865d18bd",
+        "bytes": 2834123,
+        "duration_seconds": 16.366667,
+        "video_codec": "h264",
+        "width": 1080,
+        "height": 1920,
+        "pixel_format": "yuv420p",
+        "source_url": "https://media.githubusercontent.com/media/banddude/skate-fit-files/53d55343a1863c223ebf00d545225825400618f2/videos/thrusters.mp4",
+        "sampled_frames_reviewed": 4,
+        "review_scope": "Movement variation and equipment compared with text; not a frame-by-frame or clinical technique certification."
+      }
+    },
+    {
+      "path": "videos/truck_jumps.mp4",
+      "git_blob_sha": "7650aebd17958b9160fb3ad8f2f81599a4260d53"
+    },
+    {
+      "path": "videos/weighted_calf_raises.mp4",
+      "git_blob_sha": "dd98c2d76b07b716bc2f9fd44995fb61b058b923"
+    },
+    {
+      "path": "videos/weighted_crab_walks.mp4",
+      "git_blob_sha": "0b2cb6fac2ae6c50886bce0dcd4ed9ee1e9d1134",
+      "media": {
+        "sha256": "0d4c5abdb137dfae0412ecbe783dfe021d99aa317926fa94396557b652c5bf65",
+        "bytes": 3700014,
+        "duration_seconds": 20.466667,
+        "video_codec": "h264",
+        "width": 1080,
+        "height": 1920,
+        "pixel_format": "yuv420p",
+        "source_url": "https://media.githubusercontent.com/media/banddude/skate-fit-files/53d55343a1863c223ebf00d545225825400618f2/videos/weighted_crab_walks.mp4",
+        "sampled_frames_reviewed": 4,
+        "review_scope": "Movement variation and equipment compared with text; not a frame-by-frame or clinical technique certification."
+      }
+    },
+    {
+      "path": "videos/weighted_lunges.mp4",
+      "git_blob_sha": "cb9b2b8eacfd3d5f896d8ed7116aceec443d317e",
+      "media": {
+        "sha256": "ae848e04082615679c081d16d75471b6dc3487e3c0e1e4ee686873b333d77060",
+        "bytes": 3542150,
+        "duration_seconds": 19.3,
+        "video_codec": "h264",
+        "width": 1080,
+        "height": 1920,
+        "pixel_format": "yuv420p",
+        "source_url": "https://media.githubusercontent.com/media/banddude/skate-fit-files/53d55343a1863c223ebf00d545225825400618f2/videos/weighted_lunges.mp4",
+        "sampled_frames_reviewed": 4,
+        "review_scope": "Movement variation and equipment compared with text; not a frame-by-frame or clinical technique certification."
+      }
+    },
+    {
+      "path": "videos/weighted_side_to_side_abductors.mp4",
+      "git_blob_sha": "4af227f1fc9066d31a7e8e87a0e2698ac802ea20",
+      "media": {
+        "sha256": "1f1fac69aee42a792679c2018209597e4b31e810299a7d0ce72d1e9e74079a6d",
+        "bytes": 3361736,
+        "duration_seconds": 16.466667,
+        "video_codec": "h264",
+        "width": 1080,
+        "height": 1920,
+        "pixel_format": "yuv420p",
+        "source_url": "https://media.githubusercontent.com/media/banddude/skate-fit-files/53d55343a1863c223ebf00d545225825400618f2/videos/weighted_side_to_side_abductors.mp4",
+        "sampled_frames_reviewed": 4,
+        "review_scope": "Movement variation and equipment compared with text; not a frame-by-frame or clinical technique certification."
+      }
+    },
+    {
+      "path": "videos/weighted_single_leg_balance_hold.mp4",
+      "git_blob_sha": "3ee696f78dedf0e8a21dc43804d657bf3b37ee2f",
+      "media": {
+        "sha256": "70150fa1602cb4a34f7704dfcbdda0ed1c039dbaac34fd479a31db268b6b23bb",
+        "bytes": 2737170,
+        "duration_seconds": 18.8,
+        "video_codec": "h264",
+        "width": 1080,
+        "height": 1920,
+        "pixel_format": "yuv420p",
+        "source_url": "https://media.githubusercontent.com/media/banddude/skate-fit-files/53d55343a1863c223ebf00d545225825400618f2/videos/weighted_single_leg_balance_hold.mp4",
+        "sampled_frames_reviewed": 4,
+        "review_scope": "Movement variation and equipment compared with text; not a frame-by-frame or clinical technique certification."
+      }
+    },
+    {
+      "path": "videos/weighted_step_ups.mp4",
+      "git_blob_sha": "2cca837a5cd71d483c2f8e1db39978d419d9987f",
+      "media": {
+        "sha256": "a83f661cd171dc2af591582cc118981419e683511697981553afcdfeeceeef52",
+        "bytes": 3615014,
+        "duration_seconds": 19.033333,
+        "video_codec": "h264",
+        "width": 1080,
+        "height": 1920,
+        "pixel_format": "yuv420p",
+        "source_url": "https://media.githubusercontent.com/media/banddude/skate-fit-files/53d55343a1863c223ebf00d545225825400618f2/videos/weighted_step_ups.mp4",
+        "sampled_frames_reviewed": 4,
+        "review_scope": "Movement variation and equipment compared with text; not a frame-by-frame or clinical technique certification."
+      }
+    }
+  ],
+  "review_date": "2026-12-08"
+}
